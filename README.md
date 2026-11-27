@@ -55,7 +55,7 @@ npm run dev                   # http://localhost:4321
 ├── public/
 │   ├── demo-content/        # Demo CMS images (used only without STRAPI_URL)
 │   ├── images/              # Theme images (logos, section images, icons)
-│   └── js/                  # jQuery + webflow.js (navigation, dropdowns, animations)
+│   └── js/                  # jQuery + hulax-interactions.js (navigation, dropdowns, animations)
 ├── scripts/export-demo-content.mjs
 ├── strapi/                  # Strapi 5 CMS: schemas, seed data, MCP config
 └── src/
@@ -72,7 +72,7 @@ npm run dev                   # http://localhost:4321
     ├── layouts/BaseLayout.astro
     ├── lib/                 # strapi.ts (data fetching, media helpers), links.ts
     ├── pages/               # Routes (see below)
-    ├── styles/              # normalize.css, webflow.css, hulax.webflow.css
+    ├── styles/              # normalize.css, base.css, theme.css
     └── types/strapi.ts      # Types for the Strapi responses
 ```
 
@@ -114,7 +114,7 @@ The "Cms" links in the header dropdown and footer (`"collection": "services"` in
 
 ## Animations and interactions
 
-Navigation, dropdowns, the FAQ accordion and the scroll and hover animations run on `public/js/webflow.js`, the runtime the design was built with. Its animations are keyed by the `pageId` passed to `BaseLayout` and by the `data-w-id` attributes in the markup. Keep both when you edit a section, or its animation will stop running. Elements that animate in start with `style="opacity:0"`.
+Navigation, dropdowns, the FAQ accordion and the scroll and hover animations run on `public/js/hulax-interactions.js`. Its animations are keyed by the `pageId` passed to `BaseLayout` and by the `data-w-id` attributes in the markup. Keep both when you edit a section, or its animation will stop running. Elements that animate in start with `style="opacity:0"`.
 
 ## Deployment
 

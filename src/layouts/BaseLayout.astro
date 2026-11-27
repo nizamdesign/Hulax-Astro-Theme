@@ -2,12 +2,12 @@
 import SeoMeta from '@/components/global/SeoMeta.astro';
 import config from '@/config/config.json';
 import '@/styles/normalize.css';
-import '@/styles/webflow.css';
-import '@/styles/hulax.webflow.css';
+import '@/styles/base.css';
+import '@/styles/theme.css';
 
 export interface Props {
   /**
-   * Interaction id of the page. The animations in /js/webflow.js are keyed by
+   * Interaction id of the page. The animations in /js/hulax-interactions.js are keyed by
    * this value, so each page keeps the id of the template page it came from.
    */
   pageId: string;
@@ -23,7 +23,7 @@ const { site } = config;
 ---
 
 <!doctype html>
-<html data-wf-page={pageId} data-wf-site={config.webflow.site_id} lang={site.lang}>
+<html data-wf-page={pageId} lang={site.lang}>
   <head>
     <meta charset="utf-8" />
     <SeoMeta {...seo} />
@@ -49,7 +49,7 @@ const { site } = config;
   <body>
     <slot />
     <script is:inline src="/js/jquery-3.5.1.min.js"></script>
-    <script is:inline src="/js/webflow.js"></script>
+    <script is:inline src="/js/hulax-interactions.js"></script>
     <slot name="scripts" />
   </body>
 </html>

@@ -13,9 +13,6 @@
     "meta_description": "Hulax is a clean and modern Astro theme built for solar energy providers, green tech companies, and sustainable energy startups. It’s ideal for businesses looking to showcase their services, educate customers, and highlight eco-conscious values through a stylish and functional design.",
     "meta_image": "/images/open_graph_image.webp"
   },
-  "webflow": {
-    "site_id": "681cd214e834bb2df8b624cd"
-  },
   "contact_form": {
     "action": "",
     "method": "POST"
