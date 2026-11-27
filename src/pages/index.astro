@@ -1,0 +1,670 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Nav from '@/components/global/Nav.astro';
+import Footer from '@/components/global/Footer.astro';
+import Testimonials from '@/components/sections/Testimonials.astro';
+import ServiceLink from '@/components/cms/ServiceLink.astro';
+import { getServices } from '@/lib/strapi';
+
+const services = await getServices();
+---
+
+<BaseLayout pageId="681cd214e834bb2df8b624d6">
+  <div class="sicky-sections">
+    <Nav variant="base" />
+    <section class="hero-section page-top-gap">
+      <div class="w-layout-blockcontainer main-container height-full w-container">
+        <div class="hero-contents-wrapper">
+          <div class="hero-heading-block">
+            <div class="section-title-block text-white">
+              <div class="overflow-none">
+                <h1 class="section-title one">Power the future</h1>
+              </div>
+              <div class="overflow-none">
+                <h1 class="section-title two">with Hulax</h1>
+              </div>
+            </div>
+            <div class="section-button-block">
+              <a data-w-id="25ea4c24-b3ce-46e7-54dd-f5a4ce139742" style="opacity:0" href="/contact" class="primary-button is-home w-inline-block">
+                <div class="button-bg"></div>
+                <div class="button-arrow-block left">
+                  <div aria-label="button-arrow-icon" class="button-arrow-icon w-embed"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M-5.94283e-06 9.00001L16 9.00001M16 9.00001L8 17M16 9.00001L8 1" stroke="currentColor" stroke-width="1.5"></path>
+                    </svg></div>
+                </div>
+                <div class="button-content-block">
+                  <p class="button-text">Get Started</p>
+                </div>
+                <div class="button-arrow-block right">
+                  <div aria-label="button-arrow-icon" class="button-arrow-icon w-embed"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M-5.94283e-06 9.00001L16 9.00001M16 9.00001L8 17M16 9.00001L8 1" stroke="currentColor" stroke-width="1.5"></path>
+                    </svg></div>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="hero-card-block">
+            <div data-w-id="0fbfcf3a-458f-1133-bf6f-617a0333a30a" style="opacity:0" class="hero-card">
+              <div class="hero-card-image-block"><img src="/images/hero_card_image.webp" loading="lazy" alt="Hero Card Image" class="hero-card-image"></div>
+              <div class="hero-card-info-wrapper">
+                <div class="hero-card-info-top-contents-block">
+                  <div class="card-images-block"><img src="/images/hero_card_image_one.webp" loading="lazy" alt="Hero Card Image" class="hero-card-member-image"><img src="/images/hero_card_image_two.webp" loading="lazy" alt="Hero Card Image" class="hero-card-member-image"><img src="/images/hero_card_image_three.svg" loading="lazy" alt="Hero Card Plus Icon" class="hero-card-member-image is-last"></div>
+                  <p class="hero-card-info-stats">2.3M+</p>
+                </div>
+                <div class="hero-card-info-summary-block">
+                  <p class="hero-card-info-summary">Eco-friendly <br>solar solutions for a cleaner, greener tomorrow.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-w-id="30168b0a-547d-0967-23d6-2887c8ca14bf" style="-webkit-transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="hero-section-bg"></div>
+    </section>
+  </div>
+  <div class="non-sticky-sections">
+    <section data-w-id="059ee109-591f-19c7-f263-1932060850a0" class="about-section">
+      <div class="w-layout-blockcontainer main-container w-container">
+        <div class="about-contents-wrapper">
+          <div class="section-heading-block flex-vertical-center">
+            <div data-w-id="0883a0e0-3f43-7a65-711a-1a1d5b93def3" style="opacity:0" class="section-badge">
+              <p class="tag">About Hulax</p>
+            </div>
+            <div data-w-id="a571f266-cd86-8e1b-1cec-5507c18a3410" style="opacity:0" class="about-summary-wrapper desktop">
+              <div class="about-summary-block">
+                <div class="about-summary-title one">With a mission to make solar energy accessible</div>
+                <div class="about-summary-title text-ab">With a mission to make solar energy accessible</div>
+              </div>
+              <div class="about-summary-block">
+                <div class="about-summary-title two">and impactful, Hulax has helped hundreds of homes</div>
+                <div class="about-summary-title text-ab">and impactful, Hulax has helped hundreds of homes</div>
+              </div>
+              <div class="about-summary-block">
+                <div class="about-summary-title three">and businesses transition to clean, renewable</div>
+                <div class="about-summary-title text-ab">and businesses transition to clean, renewable</div>
+              </div>
+              <div class="about-summary-block">
+                <div class="about-summary-title four">power. Join the green energy movement and</div>
+                <div class="about-summary-title text-ab">power. Join the green energy movement and</div>
+              </div>
+              <div class="about-summary-block">
+                <div class="about-summary-title five">be part of a smarter future.</div>
+                <div class="about-summary-title text-ab">be part of a smarter future.</div>
+              </div>
+            </div>
+            <div data-w-id="83e523d2-0237-3b42-c473-354e8cfa823f" style="opacity:0" class="about-summary-wrapper is-mobile">
+              <div class="about-summary-block">
+                <div class="about-summary-title">With a mission to make solar energy accessible and impactful, Hulax has helped hundreds of homes and businesses transition to clean, renewable power. Join the green energy movement and be part of a smarter future.</div>
+              </div>
+            </div>
+            <div class="section-button-block">
+              <a data-w-id="b411b562-00e3-b96a-81bd-ea59ac9c358d" style="opacity:0" href="/about" class="primary-button-v2 is-thinner w-inline-block">
+                <div class="button-bg-v2"></div>
+                <div class="button-arrow-block-v2 left small">
+                  <div aria-label="button-arrow-icon" class="button-arrow-icon w-embed"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M-5.94283e-06 9.00001L16 9.00001M16 9.00001L8 17M16 9.00001L8 1" stroke="currentColor" stroke-width="1.5"></path>
+                    </svg></div>
+                </div>
+                <div class="button-content-block">
+                  <p class="button-text is-white-mobile">Learn More About Us</p>
+                </div>
+                <div class="button-arrow-block-v2 right small">
+                  <div aria-label="button-arrow-icon" class="button-arrow-icon icon-black w-embed"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M-5.94283e-06 9.00001L16 9.00001M16 9.00001L8 17M16 9.00001L8 1" stroke="currentColor" stroke-width="1.5"></path>
+                    </svg></div>
+                </div>
+              </a>
+            </div>
+            <div class="about-images-block"><img src="/images/about_image_one.webp" loading="lazy" alt="About Image" class="about-image one"><img src="/images/about_image_two.webp" loading="lazy" alt="About Image" class="about-image two"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="features-section">
+      <div class="w-layout-blockcontainer main-container w-container">
+        <div class="features-contents-wrapper">
+          <div class="section-heading-block flex-vertical-center">
+            <div data-w-id="8d9f94a7-b578-9bea-bcfd-9bbdd9a8622c" style="opacity:0" class="section-badge">
+              <p class="tag">Our Features</p>
+            </div>
+            <div class="section-title-block">
+              <h2 class="section-title one">Solar made simple,</h2>
+              <h2 class="section-title two">sustainable, and smart</h2>
+            </div>
+          </div>
+          <div data-w-id="348b87dc-7d7b-badf-8484-c3cd1813fc59" style="opacity:0" class="feature-cards-block">
+            <div data-w-id="b5da3a19-4969-ce6a-9014-b83fe2ecf15e" class="features-card one">
+              <div class="features-icon-block">
+                <div aria-label="features-icon" class="features-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <path d="M8.33333 26.6666L16.6667 21.6666M23.3333 18.3333L31.6667 13.3333M20 8.33325V16.6666M20 23.3333V31.6666M8.33333 13.3333L16.6667 18.3333M23.3333 21.6666L31.6667 26.6666" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"></path>
+                    <path d="M34.1667 14.9999V24.1666M22.5 34.1666L31.6667 29.1666M7.49999 29.1666L17.5 34.1666M5.83333 24.9999V14.9999M7.49999 10.8333L17.5 5.83325M32.5 10.8333L22.5 5.83325" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"></path>
+                    <path d="M20 8.33325C21.3807 8.33325 22.5 7.21396 22.5 5.83325C22.5 4.45254 21.3807 3.33325 20 3.33325C18.6193 3.33325 17.5 4.45254 17.5 5.83325C17.5 7.21396 18.6193 8.33325 20 8.33325Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"></path>
+                    <path d="M20 36.6667C21.3807 36.6667 22.5 35.5475 22.5 34.1667C22.5 32.786 21.3807 31.6667 20 31.6667C18.6193 31.6667 17.5 32.786 17.5 34.1667C17.5 35.5475 18.6193 36.6667 20 36.6667Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"></path>
+                    <path d="M5.83333 15C7.21404 15 8.33333 13.8807 8.33333 12.5C8.33333 11.1193 7.21404 10 5.83333 10C4.45262 10 3.33333 11.1193 3.33333 12.5C3.33333 13.8807 4.45262 15 5.83333 15Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"></path>
+                    <path d="M34.1667 15C35.5474 15 36.6667 13.8807 36.6667 12.5C36.6667 11.1193 35.5474 10 34.1667 10C32.786 10 31.6667 11.1193 31.6667 12.5C31.6667 13.8807 32.786 15 34.1667 15Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"></path>
+                    <path d="M34.1667 30C35.5474 30 36.6667 28.8807 36.6667 27.5C36.6667 26.1193 35.5474 25 34.1667 25C32.786 25 31.6667 26.1193 31.6667 27.5C31.6667 28.8807 32.786 30 34.1667 30Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"></path>
+                    <path d="M5.83333 30C7.21404 30 8.33333 28.8807 8.33333 27.5C8.33333 26.1193 7.21404 25 5.83333 25C4.45262 25 3.33333 26.1193 3.33333 27.5C3.33333 28.8807 4.45262 30 5.83333 30Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"></path>
+                    <path d="M20 16.25L23.3333 18.125V21.875L20 23.75L16.6667 21.875V18.125L20 16.25Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"></path>
+                  </svg></div>
+              </div>
+              <div class="features-info-block">
+                <div class="features-title-block">
+                  <div class="features-title">Green<br>technology</div>
+                </div>
+                <div class="features-summary-block">
+                  <p class="features-summary">100% renewable energy with zero emissions.</p>
+                </div>
+              </div>
+            </div>
+            <div class="features-card two">
+              <div class="features-icon-block">
+                <div aria-label="features-icon" class="features-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <path d="M21.6667 5.83325H23.3333C24.8833 5.83325 25.6583 5.83325 26.2942 6.00362C28.0195 6.46595 29.3673 7.8137 29.8297 9.53915C30 10.175 30 10.95 30 12.4999H8.33333C6.49238 12.4999 5 11.0075 5 9.16659C5 7.32564 6.49238 5.83325 8.33333 5.83325H13.3333" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M5 9.16675V25.8334C5 30.5474 5 32.9044 6.46447 34.3689C7.92893 35.8334 10.2859 35.8334 15 35.8334H25C29.714 35.8334 32.071 35.8334 33.5355 34.3689C35 32.9044 35 30.5474 35 25.8334V22.5001C35 17.7861 35 15.429 33.5355 13.9645C32.071 12.5001 29.714 12.5001 25 12.5001H11.6667" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M35 20.8333H31.6666C30.8916 20.8333 30.5041 20.8333 30.1863 20.9184C29.3235 21.1496 28.6496 21.8234 28.4185 22.6863C28.3333 23.0041 28.3333 23.3916 28.3333 24.1666C28.3333 24.9416 28.3333 25.3291 28.4185 25.6469C28.6496 26.5098 29.3235 27.1836 30.1863 27.4148C30.5041 27.4999 30.8916 27.4999 31.6666 27.4999H35" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M17.5 4.16675C20.7217 4.16675 23.3334 6.77841 23.3334 10.0001C23.3334 10.8947 23.132 11.7424 22.772 12.5001H12.2281C11.8681 11.7424 11.6667 10.8947 11.6667 10.0001C11.6667 6.77841 14.2784 4.16675 17.5 4.16675Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg></div>
+              </div>
+              <div class="features-info-block">
+                <div class="features-title-block">
+                  <div class="features-title">Cost<br>savings</div>
+                </div>
+                <div class="features-summary-block">
+                  <p class="features-summary">Slash your energy bills with solar power.</p>
+                </div>
+              </div>
+            </div>
+            <div class="features-card three">
+              <div class="features-icon-block">
+                <div aria-label="features-icon" class="features-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <path d="M15.98 32.7999C15.32 33.3999 14.6385 34.1401 14.36 34.1776C14.0815 34.2151 13.7908 34.0389 13.1705 33.6867L9.99998 31.8999C9.19998 31.4999 9.15998 31.1999 9.15998 31.0999C9.15998 30.9999 9.15998 30.5766 9.41998 29.7072C10.253 26.4999 8.29998 23.0999 4.98165 22.2331C4.11181 21.9986 3.67698 21.8812 3.50515 21.6569C3.33331 21.4327 3.33331 21.0719 3.33331 20.3504V17.1446C3.33331 16.4231 3.33331 16.0623 3.50515 15.8379C3.67698 15.6138 4.11181 15.4964 4.98165 15.2619C8.23281 14.3853 10.269 11.0822 9.43031 7.85268C9.19981 6.96446 9.08448 6.52035 9.19465 6.25993C9.30481 5.99953 9.62081 5.82006 10.253 5.46113L13.1275 3.82906C13.748 3.47683 14.0581 3.30071 14.3365 3.33821C14.615 3.37573 14.929 3.68906 15.5571 4.31575C17.9893 6.74205 22.0133 6.74215 24.4453 4.3159C25.0736 3.68923 25.3876 3.37588 25.666 3.33838C25.9445 3.30088 26.2546 3.477 26.8751 3.82923L29.7496 5.46128C30.3818 5.82025 30.6978 5.99971 30.808 6.26016C30.9181 6.52061 30.8028 6.96466 30.5721 7.8528C29.7331 11.0822 31.7676 14.4033 35.0183 15.2799C35.8881 15.5144 36.323 15.6356 36.4948 15.8599C36.6666 16.0841 36.6666 16.7984 36.6666 17.5199" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+                    <path d="M25 28.7001C25 28.7001 26.6667 29.1734 27.5 30.8401C27.5 30.8401 29.327 26.6734 31.68 25.8401" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M36.6667 28.3333C36.6667 32.9357 32.9357 36.6667 28.3333 36.6667C23.731 36.6667 20 32.9357 20 28.3333C20 23.731 23.731 20 28.3333 20C32.9357 20 36.6667 23.731 36.6667 28.3333Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+                    <path d="M24.7992 15.4998C23.4992 13.6998 21.5392 12.9998 19.9392 12.9998C16.9392 13.0398 14.1992 15.5181 14.1992 18.7398C14.1992 20.5159 14.6992 21.7998 16.0992 23.1998" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+                  </svg></div>
+              </div>
+              <div class="features-info-block">
+                <div class="features-title-block">
+                  <div class="features-title">Easy<br>setup</div>
+                </div>
+                <div class="features-summary-block">
+                  <p class="features-summary">Hassle-free installation by our expert team.</p>
+                </div>
+              </div>
+            </div>
+            <div class="features-card four">
+              <div class="features-icon-block">
+                <div aria-label="features-icon" class="features-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <path d="M14.405 5.24257L11.5636 6.55595C7.18787 8.57857 5 9.58987 5 11.2499C5 12.91 7.18787 13.9213 11.5636 15.9439L14.405 17.2573C17.1587 18.5301 18.5357 19.1666 20 19.1666C21.4643 19.1666 22.8413 18.5301 25.595 17.2573L28.4363 15.9439C32.8122 13.9213 35 12.91 35 11.2499C35 9.58987 32.8122 8.57857 28.4363 6.55595L25.595 5.24257C22.8413 3.96969 21.4643 3.33325 20 3.33325C18.5357 3.33325 17.1587 3.96969 14.405 5.24257Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M34.6467 18.4954C34.8822 18.8265 35 19.1719 35 19.5515C35 21.1879 32.8122 22.1849 28.4363 24.1787L25.595 25.4734C22.8413 26.728 21.4643 27.3555 20 27.3555C18.5357 27.3555 17.1587 26.728 14.405 25.4734L11.5636 24.1787C7.18787 22.1849 5 21.1879 5 19.5515C5 19.1719 5.11778 18.8265 5.35333 18.4954" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M33.9612 27.1101C34.6537 27.6618 35 28.2116 35 28.8626C35 30.4991 32.8122 31.4959 28.4363 33.4898L25.595 34.7844C22.8413 36.0393 21.4643 36.6666 20 36.6666C18.5357 36.6666 17.1587 36.0393 14.405 34.7844L11.5636 33.4898C7.18787 31.4959 5 30.4991 5 28.8626C5 28.2116 5.3463 27.6618 6.0389 27.1101" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg></div>
+              </div>
+              <div class="features-info-block">
+                <div class="features-title-block">
+                  <div class="features-title">Long-<br>lasting</div>
+                </div>
+                <div class="features-summary-block">
+                  <p class="features-summary">Durable systems built for decades of use.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section data-w-id="61a26ae9-0beb-9009-2304-d4476bc0c5da" class="service-section">
+      <div class="main-container is-service">
+        <div class="service-contents-wrapper">
+          <div style="-webkit-transform:translate3d(0, 80px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 80px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 80px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 80px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="service-card-left-contents-block">
+            <div data-w-id="b5e6d1c4-e063-3ec2-8887-533cb1fa915c" style="-webkit-transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="service-card-image-block"></div>
+            <div class="section-title-block">
+              <h2 class="section-title text-white">Solar solutions for a greener tomorrow</h2>
+            </div>
+          </div>
+          <div style="-webkit-transform:translate3d(0, 80px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 80px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 80px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 80px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="service-card-right-contents-block">
+            <div class="section-badge is-no-gap">
+              <p class="tag">Solar Solutions</p>
+            </div>
+            <div class="service-info-wrapper">
+              <div class="service-items-wrapper w-dyn-list">
+                <div role="list" class="service-item-block w-dyn-items">
+                  {services.map((service) => <ServiceLink service={service} />)}
+                </div>
+                {services.length === 0 && (
+                  <div class="w-dyn-empty">
+                    <div>No items found.</div>
+                  </div>
+                )}
+              </div>
+            </div>
+            <div class="service-button-block">
+              <a href="/service" class="primary-button-v2 is-thinner w-inline-block">
+                <div class="button-bg-v2"></div>
+                <div class="button-arrow-block-v2 left small">
+                  <div aria-label="button-arrow-icon" class="button-arrow-icon w-embed"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M-5.94283e-06 9.00001L16 9.00001M16 9.00001L8 17M16 9.00001L8 1" stroke="currentColor" stroke-width="1.5"></path>
+                    </svg></div>
+                </div>
+                <div class="button-content-block">
+                  <p class="button-text is-white-mobile">Explore All Services</p>
+                </div>
+                <div class="button-arrow-block-v2 right small">
+                  <div aria-label="button-arrow-icon" class="button-arrow-icon icon-black w-embed"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M-5.94283e-06 9.00001L16 9.00001M16 9.00001L8 17M16 9.00001L8 1" stroke="currentColor" stroke-width="1.5"></path>
+                    </svg></div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="achievement-section">
+      <div class="w-layout-blockcontainer main-container w-container">
+        <div class="achievement-contents-wrapper">
+          <div class="section-heading-block flex-vertical-center">
+            <div class="section-title-block-3">
+              <div class="overflow-none">
+                <h2 class="section-title one">Our impact by the</h2>
+              </div>
+              <div class="overflow-none">
+                <h2 class="section-title two">numbers</h2>
+              </div>
+            </div>
+          </div>
+          <div class="achievement-info-wrapper">
+            <div data-w-id="a2fa42e0-05d3-4335-1b89-b449153044e9" style="opacity:0" class="achievement-single-info-block">
+              <div class="default-liner"></div>
+              <div class="achievement-info-block">
+                <div class="achievement-info-title-block">
+                  <div class="achivement-info-title">Solar Homes Powered</div>
+                </div>
+                <div class="stats-counter-item">
+                  <div class="stats-counter-train upper">
+                    <div class="achievement-stats-text">1<br></div>
+                    <div class="achievement-stats-text">9</div>
+                    <div class="achievement-stats-text">4</div>
+                    <div class="achievement-stats-text">6</div>
+                    <div class="achievement-stats-text">7</div>
+                    <div class="achievement-stats-text">5</div>
+                  </div>
+                  <div class="stats-counter-train lower">
+                    <div class="achievement-stats-text">0</div>
+                    <div class="achievement-stats-text">9</div>
+                    <div class="achievement-stats-text">7</div>
+                    <div class="achievement-stats-text">4</div>
+                    <div class="achievement-stats-text">3</div>
+                    <div class="achievement-stats-text">2</div>
+                  </div>
+                  <div class="counting-type-block">
+                    <div class="achievement-stats-text">,</div>
+                  </div>
+                  <div class="stats-counter-train upper">
+                    <div class="achievement-stats-text">0</div>
+                    <div class="achievement-stats-text">9</div>
+                    <div class="achievement-stats-text">7</div>
+                    <div class="achievement-stats-text">4</div>
+                    <div class="achievement-stats-text">3</div>
+                    <div class="achievement-stats-text">5</div>
+                  </div>
+                  <div class="stats-counter-train lower">
+                    <div class="achievement-stats-text">0</div>
+                    <div class="achievement-stats-text">9</div>
+                    <div class="achievement-stats-text">7</div>
+                    <div class="achievement-stats-text">4</div>
+                    <div class="achievement-stats-text">3</div>
+                    <div class="achievement-stats-text">0</div>
+                  </div>
+                  <div class="stats-counter-train upper">
+                    <div class="achievement-stats-text">0</div>
+                    <div class="achievement-stats-text">4</div>
+                    <div class="achievement-stats-text">7</div>
+                    <div class="achievement-stats-text">3</div>
+                    <div class="achievement-stats-text">1</div>
+                    <div class="achievement-stats-text">9</div>
+                  </div>
+                  <div class="counting-type-block">
+                    <div class="achievement-stats-text">+</div>
+                  </div>
+                </div>
+                <div class="achievements-summary">
+                  <p class="achievement-summary">Families enjoying clean, renewable energy thanks to Hulax’s eco-friendly systems.</p>
+                </div>
+              </div>
+              <div class="default-liner"></div>
+            </div>
+            <div data-w-id="a2fa42e0-05d3-4335-1b89-b4491530453c" style="opacity:0" class="achievement-single-info-block">
+              <div class="achievement-info-block">
+                <div class="achievement-info-title-block">
+                  <div class="achivement-info-title">CO2 Emissions Reduced</div>
+                </div>
+                <div class="stats-counter-item">
+                  <div class="stats-counter-train upper">
+                    <div class="achievement-stats-text">8<br></div>
+                    <div class="achievement-stats-text">9</div>
+                    <div class="achievement-stats-text">4</div>
+                    <div class="achievement-stats-text">6</div>
+                    <div class="achievement-stats-text">7</div>
+                    <div class="achievement-stats-text">5</div>
+                  </div>
+                  <div class="stats-counter-train lower">
+                    <div class="achievement-stats-text">0</div>
+                    <div class="achievement-stats-text">9</div>
+                    <div class="achievement-stats-text">7</div>
+                    <div class="achievement-stats-text">4</div>
+                    <div class="achievement-stats-text">3</div>
+                    <div class="achievement-stats-text">5</div>
+                  </div>
+                  <div class="counting-type-block">
+                    <div class="achievement-stats-text">,</div>
+                  </div>
+                  <div class="stats-counter-train upper">
+                    <div class="achievement-stats-text">0</div>
+                    <div class="achievement-stats-text">9</div>
+                    <div class="achievement-stats-text">7</div>
+                    <div class="achievement-stats-text">4</div>
+                    <div class="achievement-stats-text">3</div>
+                    <div class="achievement-stats-text">5</div>
+                  </div>
+                  <div class="stats-counter-train lower">
+                    <div class="achievement-stats-text">0</div>
+                    <div class="achievement-stats-text">9</div>
+                    <div class="achievement-stats-text">7</div>
+                    <div class="achievement-stats-text">4</div>
+                    <div class="achievement-stats-text">3</div>
+                    <div class="achievement-stats-text">0</div>
+                  </div>
+                  <div class="stats-counter-train upper">
+                    <div class="achievement-stats-text">0</div>
+                    <div class="achievement-stats-text">4</div>
+                    <div class="achievement-stats-text">7</div>
+                    <div class="achievement-stats-text">3</div>
+                    <div class="achievement-stats-text">1</div>
+                    <div class="achievement-stats-text">9</div>
+                  </div>
+                  <div class="counting-type-block">
+                    <div class="achievement-stats-text">tn</div>
+                  </div>
+                </div>
+                <div class="achievements-summary">
+                  <p class="achievement-summary">Equivalent to planting millions of trees, helping combat climate change.</p>
+                </div>
+              </div>
+              <div class="default-liner"></div>
+            </div>
+            <div data-w-id="a2fa42e0-05d3-4335-1b89-b4491530458e" style="opacity:0" class="achievement-single-info-block">
+              <div class="achievement-info-block">
+                <div class="achievement-info-title-block">
+                  <div class="achivement-info-title">Megawatts of Solar Energy</div>
+                </div>
+                <div class="stats-counter-item">
+                  <div class="stats-counter-train upper">
+                    <div class="achievement-stats-text">1<br></div>
+                    <div class="achievement-stats-text">9</div>
+                    <div class="achievement-stats-text">4</div>
+                    <div class="achievement-stats-text">6</div>
+                    <div class="achievement-stats-text">7</div>
+                    <div class="achievement-stats-text">5</div>
+                  </div>
+                  <div class="stats-counter-train lower">
+                    <div class="achievement-stats-text">0</div>
+                    <div class="achievement-stats-text">9</div>
+                    <div class="achievement-stats-text">7</div>
+                    <div class="achievement-stats-text">4</div>
+                    <div class="achievement-stats-text">3</div>
+                    <div class="achievement-stats-text">5</div>
+                  </div>
+                  <div class="stats-counter-train upper">
+                    <div class="achievement-stats-text">0</div>
+                    <div class="achievement-stats-text">9</div>
+                    <div class="achievement-stats-text">7</div>
+                    <div class="achievement-stats-text">4</div>
+                    <div class="achievement-stats-text">3</div>
+                    <div class="achievement-stats-text">5</div>
+                  </div>
+                  <div class="counting-type-block">
+                    <div class="achievement-stats-text">mw</div>
+                  </div>
+                </div>
+                <div class="achievements-summary">
+                  <p class="achievement-summary">Sustainable power generated to light up communities with zero emissions.</p>
+                </div>
+              </div>
+              <div class="default-liner"></div>
+            </div>
+            <div data-w-id="a2fa42e0-05d3-4335-1b89-b449153045c3" style="opacity:0" class="achievement-single-info-block">
+              <div class="achievement-info-block">
+                <div class="achievement-info-title-block">
+                  <div class="achivement-info-title">Years of Green Expertise</div>
+                </div>
+                <div class="stats-counter-item">
+                  <div class="stats-counter-train upper">
+                    <div class="achievement-stats-text">1<br></div>
+                    <div class="achievement-stats-text">9</div>
+                    <div class="achievement-stats-text">4</div>
+                    <div class="achievement-stats-text">6</div>
+                    <div class="achievement-stats-text">7</div>
+                    <div class="achievement-stats-text">5</div>
+                  </div>
+                  <div class="stats-counter-train lower">
+                    <div class="achievement-stats-text">0</div>
+                    <div class="achievement-stats-text">9</div>
+                    <div class="achievement-stats-text">7</div>
+                    <div class="achievement-stats-text">4</div>
+                    <div class="achievement-stats-text">3</div>
+                    <div class="achievement-stats-text">0</div>
+                  </div>
+                  <div class="counting-type-block">
+                    <div class="achievement-stats-text">+</div>
+                  </div>
+                </div>
+                <div class="achievements-summary">
+                  <p class="achievement-summary">A decade of innovating and delivering reliable solar solutions worldwide.</p>
+                </div>
+              </div>
+              <div class="default-liner"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section data-w-id="4d541c79-1e34-a8b6-87dd-845a12b60c4f" class="proces-section">
+      <div class="gallery-sticky-wrapper">
+        <div class="gallery-image-sticky">
+          <div class="w-layout-blockcontainer main-container w-container">
+            <div class="process-contents-wrapper">
+              <div data-w-id="fad868e4-d7ff-f3c5-258d-10fdb0343d73" style="opacity:0" class="process-card">
+                <div class="process-card-contents-block">
+                  <div data-w-id="4a3eefc0-df1f-0209-d7fd-dd21b7e18dcf" style="opacity:0" class="process-card-info-block">
+                    <div class="section-badge">
+                      <p class="tag text-white">Our Process</p>
+                    </div>
+                    <div class="process-card-title-block">
+                      <h2 class="section-title text-white">How it works</h2>
+                    </div>
+                    <div class="process-info-wrapper">
+                      <div class="process-info-block one">
+                        <div class="process-info-order-block">
+                          <div class="process-order-text">01.</div>
+                        </div>
+                        <div class="process-info-details-block">
+                          <div class="process-info-title-block">
+                            <div class="process-info-title">Free consultation</div>
+                          </div>
+                          <div class="process-summary-block">
+                            <p class="process-summary">Schedule a chat with our solar specialists.</p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="process-info-block two">
+                        <div class="process-info-order-block">
+                          <div class="process-order-text">02.</div>
+                        </div>
+                        <div class="process-info-details-block">
+                          <div class="process-info-title-block">
+                            <div class="process-info-title">Design &amp; install</div>
+                          </div>
+                          <div class="process-summary-block">
+                            <p class="process-summary">We’ll plan, customize, and install your solar system.</p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="process-info-block three">
+                        <div class="process-info-order-block">
+                          <div class="process-order-text">03.</div>
+                        </div>
+                        <div class="process-info-details-block">
+                          <div class="process-info-title-block">
+                            <div class="process-info-title">Start saving</div>
+                          </div>
+                          <div class="process-summary-block">
+                            <p class="process-summary">Enjoy clean energy and reduced bills from day one.</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="process-stats-block">
+                    <div data-w-id="1549429b-fa3a-1c81-b52c-f124562b0ac7" style="opacity:0" class="process-stats-card">
+                      <div class="process-stat-card-texts-block">
+                        <p class="process-stats-summary">Energy efficiency</p>
+                        <div class="process-stat-text">74%</div>
+                        <p class="process-stats-summary">In the past 30 days</p>
+                      </div>
+                      <div class="proces-stat-image-block"><img src="/images/process_stat_image.webp" loading="lazy" sizes="100vw" srcset="/images/process_stat_image-p-500.webp 500w, /images/process_stat_image.webp 896w" alt="Process Stats Image" class="proces-stat-image"></div>
+                    </div>
+                    <div data-w-id="0996bc8d-25d4-0753-d42e-63f265c181c3" style="-webkit-transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="process-stats-card-bg"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <Testimonials />
+    <section class="faq-section">
+      <div class="w-layout-blockcontainer main-container is-faq w-container">
+        <div class="faq-contents-wrapper">
+          <div class="section-heading-block flex-vertical-center">
+            <div data-w-id="c14b754e-0697-f421-6d59-d802892fce27" style="opacity:0" class="section-badge">
+              <p class="tag">frequently asked questions</p>
+            </div>
+            <div class="section-title-block">
+              <div class="overflow-none">
+                <h2 class="section-title one">Your solar questions,</h2>
+              </div>
+              <div class="overflow-none">
+                <h2 class="section-title two">answered</h2>
+              </div>
+            </div>
+          </div>
+          <div class="faq-items-wrapper">
+            <div data-w-id="d8fadb41-b5e0-8b6d-433f-fe29e1920d32" style="opacity:0" class="faq-single-item-block">
+              <div data-hover="false" data-delay="0" class="faq-item w-dropdown">
+                <div class="faq-toggle w-dropdown-toggle">
+                  <div class="faq-item-title-block">
+                    <div class="faq-title">How do I search for properties on Hulax?</div>
+                  </div>
+                  <div class="faq-icon-block">
+                    <div aria-label="faq-icon" class="faq-icon w-embed"><svg width="24" height="14" viewBox="0 0 24 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 2.00008C22 2.00008 14.6352 12 12 12C9.36467 12 2 2 2 2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </svg></div>
+                  </div>
+                </div>
+                <nav class="faq-contents w-dropdown-list">
+                  <div class="faq-summary-block">
+                    <p class="faq-summary">You can use the search bar on the homepage and apply filters like location, price, property type, and number of bedrooms to find the perfect match.</p>
+                  </div>
+                </nav>
+              </div>
+              <div class="faq-liner"></div>
+            </div>
+            <div data-w-id="19cce23f-0367-d5d3-7d8f-0ddea6555778" style="opacity:0" class="faq-single-item-block">
+              <div data-hover="false" data-delay="0" class="faq-item w-dropdown">
+                <div class="faq-toggle w-dropdown-toggle">
+                  <div class="faq-item-title-block">
+                    <div class="faq-title">Are the property listings verified?</div>
+                  </div>
+                  <div class="faq-icon-block">
+                    <div aria-label="faq-icon" class="faq-icon w-embed"><svg width="24" height="14" viewBox="0 0 24 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 2.00008C22 2.00008 14.6352 12 12 12C9.36467 12 2 2 2 2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </svg></div>
+                  </div>
+                </div>
+                <nav class="faq-contents w-dropdown-list">
+                  <div class="faq-summary-block">
+                    <p class="faq-summary">You can use the search bar on the homepage and apply filters like location, price, property type, and number of bedrooms to find the perfect match.</p>
+                  </div>
+                </nav>
+              </div>
+              <div class="faq-liner"></div>
+            </div>
+            <div data-w-id="5b9f0119-1dc1-05d1-11b0-b1b5ae9babaa" style="opacity:0" class="faq-single-item-block">
+              <div data-hover="false" data-delay="0" class="faq-item w-dropdown">
+                <div class="faq-toggle w-dropdown-toggle">
+                  <div class="faq-item-title-block">
+                    <div class="faq-title">Can I schedule a property visit?</div>
+                  </div>
+                  <div class="faq-icon-block">
+                    <div aria-label="faq-icon" class="faq-icon w-embed"><svg width="24" height="14" viewBox="0 0 24 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 2.00008C22 2.00008 14.6352 12 12 12C9.36467 12 2 2 2 2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </svg></div>
+                  </div>
+                </div>
+                <nav class="faq-contents w-dropdown-list">
+                  <div class="faq-summary-block">
+                    <p class="faq-summary">You can use the search bar on the homepage and apply filters like location, price, property type, and number of bedrooms to find the perfect match.</p>
+                  </div>
+                </nav>
+              </div>
+              <div class="faq-liner"></div>
+            </div>
+            <div data-w-id="3c8feec2-80da-8d3f-ef43-aa49771a3aa7" style="opacity:0" class="faq-single-item-block">
+              <div data-hover="false" data-delay="0" class="faq-item w-dropdown">
+                <div class="faq-toggle w-dropdown-toggle">
+                  <div class="faq-item-title-block">
+                    <div class="faq-title">How do I find a trusted real estate agent?</div>
+                  </div>
+                  <div class="faq-icon-block">
+                    <div aria-label="faq-icon" class="faq-icon w-embed"><svg width="24" height="14" viewBox="0 0 24 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 2.00008C22 2.00008 14.6352 12 12 12C9.36467 12 2 2 2 2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </svg></div>
+                  </div>
+                </div>
+                <nav class="faq-contents w-dropdown-list">
+                  <div class="faq-summary-block">
+                    <p class="faq-summary">You can use the search bar on the homepage and apply filters like location, price, property type, and number of bedrooms to find the perfect match.</p>
+                  </div>
+                </nav>
+              </div>
+              <div class="faq-liner"></div>
+            </div>
+            <div data-w-id="156ff501-eeda-6f41-40ce-87200855e0f9" style="opacity:0" class="faq-single-item-block">
+              <div data-hover="false" data-delay="0" class="faq-item w-dropdown">
+                <div class="faq-toggle w-dropdown-toggle">
+                  <div class="faq-item-title-block">
+                    <div class="faq-title">How do I contact Habixa for support?</div>
+                  </div>
+                  <div class="faq-icon-block">
+                    <div aria-label="faq-icon" class="faq-icon w-embed"><svg width="24" height="14" viewBox="0 0 24 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 2.00008C22 2.00008 14.6352 12 12 12C9.36467 12 2 2 2 2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </svg></div>
+                  </div>
+                </div>
+                <nav class="faq-contents w-dropdown-list">
+                  <div class="faq-summary-block">
+                    <p class="faq-summary">You can use the search bar on the homepage and apply filters like location, price, property type, and number of bedrooms to find the perfect match.</p>
+                  </div>
+                </nav>
+              </div>
+              <div class="faq-liner"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <Footer />
+  </div>
+</BaseLayout>

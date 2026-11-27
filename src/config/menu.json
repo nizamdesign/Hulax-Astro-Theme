@@ -1,0 +1,67 @@
+{
+  "main": [
+    { "name": "Home", "url": "/" },
+    { "name": "About", "url": "/about" },
+    { "name": "Solar Solutions", "url": "/service" },
+    { "name": "Projects", "url": "/project" },
+    {
+      "name": "Pages",
+      "dropdown": [
+        {
+          "title": "Pages",
+          "links": [
+            { "name": "Home", "url": "/" },
+            { "name": "About us", "url": "/about" },
+            { "name": "Service", "url": "/service" },
+            { "name": "Team", "url": "/team" },
+            { "name": "Projects", "url": "/project" },
+            { "name": "Blog", "url": "/blog" },
+            { "name": "Contact Us", "url": "/contact" }
+          ]
+        },
+        {
+          "title": "Cms",
+          "links": [
+            { "name": "Service Details", "collection": "services" },
+            { "name": "Projects Details", "collection": "projects" },
+            { "name": "Blogs Details", "collection": "blogs" }
+          ]
+        },
+        {
+          "title": "Utility",
+          "links": [
+            { "name": "Style Guide", "url": "/utility/style-guide" },
+            { "name": "Licenses", "url": "/utility/licenses" },
+            { "name": "Changelog", "url": "/utility/changelog" },
+            { "name": "401", "url": "/401" },
+            { "name": "404", "url": "/404" }
+          ]
+        }
+      ]
+    },
+    { "name": "Blogs", "url": "/blog" }
+  ],
+  "cta": { "name": "Contact us", "url": "/contact" },
+  "footer": [
+    [
+      { "name": "Home", "url": "/" },
+      { "name": "About", "url": "/about" },
+      { "name": "Services", "url": "/service" },
+      { "name": "Team", "url": "/team" },
+      { "name": "Blog", "url": "/blog" }
+    ],
+    [
+      { "name": "Project", "url": "/project" },
+      { "name": "Contact", "url": "/contact" },
+      { "name": "Service details", "collection": "services" },
+      { "name": "Blog details", "collection": "blogs" }
+    ],
+    [
+      { "name": "License", "url": "/utility/licenses" },
+      { "name": "Style guide", "url": "/utility/style-guide" },
+      { "name": "Changelog", "url": "/utility/changelog" },
+      { "name": "401", "url": "/401" },
+      { "name": "404", "url": "/404" }
+    ]
+  ]
+}

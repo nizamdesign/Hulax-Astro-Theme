@@ -1,0 +1,104 @@
+---
+import ArrowIcon from '@/components/ui/ArrowIcon.astro';
+import config from '@/config/config.json';
+import menu from '@/config/menu.json';
+import { currentAttrs, resolveLink, type MenuLink } from '@/lib/links';
+
+export interface Props {
+  /** "base" is the transparent home-page bar, "v2" the solid bar used on inner pages. */
+  variant?: 'base' | 'v2';
+}
+
+const { variant = 'v2' } = Astro.props;
+const path = Astro.url.pathname;
+
+type MainItem = MenuLink & { dropdown?: { title: string; links: MenuLink[] }[] };
+
+// Resolve CMS-backed links ("collection") to real URLs before rendering.
+const items = await Promise.all(
+  (menu.main as MainItem[]).map(async (item) => ({
+    ...item,
+    href: item.dropdown ? undefined : await resolveLink(item),
+    groups: item.dropdown
+      ? await Promise.all(
+          item.dropdown.map(async (group) => ({
+            title: group.title,
+            links: await Promise.all(group.links.map(async (link) => ({ name: link.name, href: await resolveLink(link) }))),
+          })),
+        )
+      : undefined,
+  })),
+);
+---
+
+<div data-wf--nav--variant={variant} class="nav-wrapper">
+  <div class="w-layout-blockcontainer main-container w-container">
+    <div data-animation="default" data-collapse="medium" data-duration="400" data-easing="ease" data-easing2="ease" role="banner" class={variant === 'v2' ? 'navbar w-variant-668e1297-463f-8a34-0937-e60ca6b6c3f7 w-nav' : 'navbar w-nav'}>
+      <div class="nav-contents-wrapper">
+        <a {...currentAttrs('/', path, 'w-nav-brand')}><img src={config.site.logo} loading="lazy" alt="Brand Logo" class="brand-logo"></a>
+        <nav role="navigation" class="nav-menu w-nav-menu">
+          {items.map((item) =>
+            item.groups ? (
+              <div data-delay="200" data-hover="false" data-w-id="37d3630b-13ef-c839-5f65-55acb53a2d76" class="nav-link is-page w-dropdown">
+                <div class="dropdown-toggle w-dropdown-toggle">
+                  <div class="nav-link-text">{item.name}</div>
+                  <div aria-label="dropdown-icon" class="dropdown-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="8" viewBox="0 0 14 8" fill="none">
+                      <path d="M0.941406 1.00008L6.23431 6.29297C6.56761 6.62631 6.73431 6.79297 6.94141 6.79297C7.14851 6.79297 7.31521 6.62631 7.64851 6.29297L12.9414 1.00008" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></div>
+                </div>
+                <nav class="nav-dropdown-list is-pages w-dropdown-list">
+                  <div class="dropdown-menu-wrapper">
+                    <div class="drop-down-menu-block">
+                      {item.groups.map((group) => (
+                        <div class="dropdown-link-single-block">
+                          <div class="dropdown-inner-header-block">
+                            <div class="nav-menu-title">{group.title}</div>
+                            <div class="nav-dropdown-liner"></div>
+                          </div>
+                          <div class="dropdown-links-block">
+                            {group.links.map((link) => (
+                              <a {...currentAttrs(link.href, path, 'nav-dropdown-link w-dropdown-link')}>{link.name}</a>
+                            ))}
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </nav>
+              </div>
+            ) : (
+              <a {...currentAttrs(item.href!, path, 'nav-link w-nav-link')}>{item.name}</a>
+            ),
+          )}
+          <a href={menu.cta.url} class="primary-button is-nav-menu w-inline-block">
+            <div class="button-bg"></div>
+            <div class="button-arrow-block left">
+              <div class="button-arrow-icon w-embed"><ArrowIcon /></div>
+            </div>
+            <div class="button-content-block">
+              <p class="button-text is-white-mobile">{menu.cta.name}</p>
+            </div>
+            <div class="button-arrow-block is-nav right">
+              <div class="button-arrow-icon w-embed"><ArrowIcon /></div>
+            </div>
+          </a>
+        </nav>
+        <div class="nav-buttons-block">
+          <a href={menu.cta.url} class="primary-button is-nav w-inline-block">
+            <div class="button-bg"></div>
+            <div class="button-arrow-block left">
+              <div aria-label="button-arrow-icon" class="button-arrow-icon w-embed"><ArrowIcon /></div>
+            </div>
+            <div class="button-content-block">
+              <p class="button-text">{menu.cta.name}</p>
+            </div>
+            <div class="button-arrow-block right">
+              <div aria-label="button-arrow-icon" class="button-arrow-icon w-embed"><ArrowIcon /></div>
+            </div>
+          </a>
+          <div class="menu-button w-nav-button" aria-label="menu"><img src="/images/nav_menu_icon.svg" loading="lazy" alt="" class="nav-menu-icon"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

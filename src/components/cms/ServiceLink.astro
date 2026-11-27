@@ -1,0 +1,16 @@
+---
+import type { Service } from '@/types/strapi';
+import { entryUrl } from '@/lib/strapi';
+
+export interface Props {
+  service: Service;
+}
+const { service } = Astro.props;
+---
+
+<div role="listitem" class="sertvice-item w-dyn-item">
+  <a href={entryUrl('services', service.slug)} class="service-link-block w-inline-block">
+    <h3 class="service-title">{service.name}</h3>
+    <div class="service-link-liner"></div>
+  </a>
+</div>

@@ -1,0 +1,45 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Nav from '@/components/global/Nav.astro';
+import Footer from '@/components/global/Footer.astro';
+import TeamCard from '@/components/cms/TeamCard.astro';
+import { getTeamMembers } from '@/lib/strapi';
+
+const members = await getTeamMembers();
+---
+
+<BaseLayout pageId="681cd4102a3e6b1c7deccda3">
+  <Nav variant="v2" />
+  <main class="main">
+    <section class="team-section page-top-gap">
+      <div class="w-layout-blockcontainer main-container w-container">
+        <div class="team-contents-wrapper">
+          <div class="section-heading-block flex-vertical-center">
+            <div data-w-id="72175a0a-cc11-a232-cd4b-f7e54751879e" style="opacity:0" class="section-badge">
+              <p class="tag">Our Experts</p>
+            </div>
+            <div class="section-title-block max-width-700">
+              <div class="overflow-none">
+                <h1 class="section-title one">Our team of solar</h1>
+              </div>
+              <div class="overflow-none">
+                <h1 class="section-title two">experts</h1>
+              </div>
+            </div>
+          </div>
+          <div data-w-id="4b18349b-ae59-8c08-efcf-9922c572cb75" style="opacity:0" class="team-cards-wraper w-dyn-list">
+            <div role="list" class="team-cards-block w-dyn-items">
+              {members.map((member) => <TeamCard member={member} />)}
+            </div>
+            {members.length === 0 && (
+              <div class="w-dyn-empty">
+                <div>No items found.</div>
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

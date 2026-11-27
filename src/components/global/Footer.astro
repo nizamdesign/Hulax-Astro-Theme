@@ -1,0 +1,79 @@
+---
+import ArrowIcon from '@/components/ui/ArrowIcon.astro';
+import SocialIcon from '@/components/ui/SocialIcon.astro';
+import config from '@/config/config.json';
+import menu from '@/config/menu.json';
+import social from '@/config/social.json';
+import { currentAttrs, resolveLink, type MenuLink } from '@/lib/links';
+
+const path = Astro.url.pathname;
+const { footer } = config;
+
+// Webflow interaction ids of the three link columns (they fade in on scroll).
+const columnIds = ['c03bb59a-cc95-887c-f1a5-3f597d73ba68', 'c03bb59a-cc95-887c-f1a5-3f597d73ba78', 'c03bb59a-cc95-887c-f1a5-3f597d73ba88'];
+
+const columns = await Promise.all(
+  (menu.footer as MenuLink[][]).map((links) =>
+    Promise.all(links.map(async (link) => ({ name: link.name, href: await resolveLink(link) }))),
+  ),
+);
+---
+
+<section class="footer-section">
+  <div class="w-layout-blockcontainer main-container w-container">
+    <div class="footer-contents-wrapper">
+      <div class="footer-heading-block">
+        <div class="section-title-block text-white">
+          <div class="overflow-none">
+            <h2 class="section-title one">Ready to harness the</h2>
+          </div>
+          <div class="overflow-none">
+            <h2 class="section-title two">power of the sun?</h2>
+          </div>
+        </div>
+        <div class="section-button-block">
+          <a data-w-id="2412c5c8-05c5-554a-d095-35a6ef02b411" href="/contact" class="primary-button w-inline-block">
+            <div class="button-bg"></div>
+            <div class="button-arrow-block left">
+              <div aria-label="button-arrow-icon" class="button-arrow-icon w-embed"><ArrowIcon /></div>
+            </div>
+            <div class="button-content-block">
+              <p class="button-text">Connect With Us</p>
+            </div>
+            <div class="button-arrow-block right">
+              <div aria-label="button-arrow-icon" class="button-arrow-icon w-embed"><ArrowIcon /></div>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links-wrapper">
+        {columns.map((links, index) => (
+          <div data-w-id={columnIds[index]} class="footer-links-block">
+            {links.map((link) => <a {...currentAttrs(link.href, path, 'footer-link-text')}>{link.name}</a>)}
+          </div>
+        ))}
+      </div>
+      <div class="footer-bottom-contents-wrapper">
+        <a data-w-id="c03bb59a-cc95-887c-f1a5-3f597d73ba99" {...currentAttrs('/', path, 'brand-block w-inline-block')}><img src={config.site.logo_footer} loading="lazy" alt="Brand Logo" class="brand-image"></a>
+        <div data-w-id="c03bb59a-cc95-887c-f1a5-3f597d73ba9b" class="footer-info-contents-block">
+          <div class="social-meadia-wrapper">
+            <div class="social-meadia-title-block">
+              <p class="social-meadia-title">Social media</p>
+            </div>
+            <div class="social-meadia-logo-wrapper">
+              {social.main.map((item) => (
+                <a href={item.url} target="_blank" rel="noopener" aria-label={item.label} class="social-meadia-block w-inline-block">
+                  <div class="social-meadia-icon w-embed"><SocialIcon name={item.name} /></div>
+                </a>
+              ))}
+            </div>
+          </div>
+          <div class="footer-lower-text-block">
+            <p class="footer-lower-text">{footer.credit_text} <a href={footer.credit_url} target="_blank" rel="noopener" class="lower-link-text">{footer.credit_name}</a> - {footer.powered_by_text} <a href={footer.powered_by_url} target="_blank" rel="noopener" class="lower-link-text">{footer.powered_by_name}</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

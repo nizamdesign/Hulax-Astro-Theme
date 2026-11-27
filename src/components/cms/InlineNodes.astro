@@ -1,0 +1,30 @@
+---
+import type { InlineNode, TextNode } from '@/types/strapi';
+
+export interface Props {
+  nodes: InlineNode[];
+}
+const { nodes } = Astro.props;
+
+// Wraps text in the formatting tags Strapi's Blocks editor can apply.
+function format(node: TextNode): string {
+  let html = node.text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\n/g, '<br>');
+  if (node.code) html = `<code>${html}</code>`;
+  if (node.bold) html = `<strong>${html}</strong>`;
+  if (node.italic) html = `<em>${html}</em>`;
+  if (node.underline) html = `<u>${html}</u>`;
+  if (node.strikethrough) html = `<s>${html}</s>`;
+  return html;
+}
+const isExternal = (url: string) => /^https?:\/\//.test(url);
+---
+
+{nodes.map((node) =>
+  node.type === 'link' ? (
+    <a href={node.url} target={isExternal(node.url) ? '_blank' : undefined} rel={isExternal(node.url) ? 'noopener' : undefined}>
+      <Fragment set:html={node.children.map(format).join('')} />
+    </a>
+  ) : (
+    <Fragment set:html={format(node)} />
+  ),
+)}

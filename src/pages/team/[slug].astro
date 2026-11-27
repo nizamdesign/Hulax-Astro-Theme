@@ -1,0 +1,66 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Nav from '@/components/global/Nav.astro';
+import Footer from '@/components/global/Footer.astro';
+import TeamSocialIcon from '@/components/ui/TeamSocialIcon.astro';
+import { getTeamMembers, imageSrcset, mediaUrl } from '@/lib/strapi';
+import type { TeamMember } from '@/types/strapi';
+
+export async function getStaticPaths() {
+  const members = await getTeamMembers();
+  return members.map((member) => ({ params: { slug: member.slug } }));
+}
+
+// Looked up at render time (not passed through props) so edits in Strapi show up in dev without a restart.
+const member = ((await getTeamMembers()) as TeamMember[]).find((entry) => entry.slug === Astro.params.slug);
+if (!member) return Astro.redirect('/404');
+---
+
+<BaseLayout pageId="682aaff5e7c891e1e8ff56a5" title={member.name} description={member.bio ?? undefined} image={mediaUrl(member.image?.url)}>
+  <Nav variant="v2" />
+  <main class="main">
+    <section class="agent-details-section">
+      <div class="agent-details-section-gap page-top-gap">
+        <div class="w-layout-blockcontainer main-container w-container">
+          <div class="agent-details-content-wrap">
+            <div class="agent-details-content-block">
+              <div data-w-id="2c49be9a-4205-2f45-f647-2d47041ac789" style="opacity:0" class="agent-details-image-block"><img loading="lazy" src={mediaUrl(member.image?.url)} alt={member.image?.alternativeText || 'Agent Image'} sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" srcset={imageSrcset(member.image)} class="agent-details-image"></div>
+              <div data-w-id="2c49be9a-4205-2f45-f647-2d47041ac78b" style="opacity:0" class="agent-details-text-content">
+                <div class="agent-details-info-content">
+                  <div class="agent-info">
+                    <div class="title-block">
+                      <div class="team-member-name-text">{member.name}</div>
+                    </div>
+                    <div class="summery-block">
+                      <div class="paragraph-small">{member.designation}</div>
+                    </div>
+                    <div class="agent-details-community-links-block">
+                      <a href={member.socialLinkOne || '#'} target="_blank" rel="noopener" aria-label="LinkedIn" class="agent-details-social-media-link-block w-inline-block">
+                        <div aria-label="agent-community-link-icon" class="agent-community-link-icon w-embed"><TeamSocialIcon name="linkedin" width={22} height={22} /></div>
+                      </a>
+                      <a href={member.socialLinkTwo || '#'} target="_blank" rel="noopener" aria-label="Instagram" class="agent-details-social-media-link-block w-inline-block">
+                        <div aria-label="agent-community-link-icon" class="agent-community-link-icon w-embed"><TeamSocialIcon name="instagram" width={22} height={22} /></div>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="agent-contact-block">
+                    <a href={`mailto:${member.email ?? ''}`} class="agent-contact-text-block w-inline-block"><img loading="lazy" src="/images/mail-01.svg" alt="mail Icon" class="agent-contact-icon">
+                      <div class="contact-text">{member.email}</div>
+                    </a>
+                    <a href={`tel:${member.phone ?? ''}`} class="agent-contact-text-block w-inline-block"><img loading="lazy" src="/images/call-02.svg" alt="call icon" class="agent-contact-icon">
+                      <div class="contact-text">{member.phone}</div>
+                    </a>
+                  </div>
+                </div>
+                <div class="agent-details-text-block">
+                  <div class="agent-details">{member.bio}</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

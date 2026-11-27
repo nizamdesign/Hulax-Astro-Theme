@@ -1,0 +1,65 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Nav from '@/components/global/Nav.astro';
+import Footer from '@/components/global/Footer.astro';
+import ServiceCard from '@/components/cms/ServiceCard.astro';
+import { getServices } from '@/lib/strapi';
+
+const services = await getServices();
+---
+
+<BaseLayout pageId="681cd3f88a82909c65c73ee7">
+  <Nav variant="v2" />
+  <main class="main">
+    <section class="service-hero-section page-top-gap">
+      <div class="w-layout-blockcontainer main-container w-container">
+        <div class="service-hero-contents-wrapper">
+          <div class="section-heading-block flex-vertical-center">
+            <div data-w-id="86a6bfcd-5831-4999-71b4-53e954396d04" style="opacity:0" class="section-badge">
+              <p class="tag">Solar Solutions</p>
+            </div>
+            <div class="section-title-block">
+              <div class="overflow-none">
+                <h1 class="section-title one">Sustainable solar</h1>
+              </div>
+              <div class="overflow-none">
+                <h1 class="section-title two">solutions for all</h1>
+              </div>
+            </div>
+          </div>
+          <div data-w-id="b7c4fb36-a9ce-8364-b3d1-31ffac66b13f" style="opacity:0" class="service-hero-image-block"></div>
+        </div>
+      </div>
+    </section>
+    <section class="service-section-v2">
+      <div class="w-layout-blockcontainer main-container w-container">
+        <div class="service-v2-contents-wrapper">
+          <div class="section-heading-block">
+            <div data-w-id="42c82675-fd6c-a57d-c81a-8654d4dc1aa8" style="opacity:0" class="section-badge">
+              <p class="tag">Solar Solutions</p>
+            </div>
+            <div class="section-title-block max-width-500">
+              <div class="overflow-none">
+                <h2 class="section-title one">Green energy,</h2>
+              </div>
+              <div class="overflow-none">
+                <h2 class="section-title two">customized for you</h2>
+              </div>
+            </div>
+          </div>
+          <div class="service-cards-wrapper w-dyn-list">
+            <div role="list" class="service-cards-block w-dyn-items">
+              {services.map((service) => <ServiceCard service={service} />)}
+            </div>
+            {services.length === 0 && (
+              <div class="w-dyn-empty">
+                <div>No items found.</div>
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

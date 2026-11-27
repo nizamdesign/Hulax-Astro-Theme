@@ -1,0 +1,67 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Nav from '@/components/global/Nav.astro';
+import Footer from '@/components/global/Footer.astro';
+import RichText from '@/components/cms/RichText.astro';
+import { getProjects, imageSrcset, mediaUrl } from '@/lib/strapi';
+import type { Project } from '@/types/strapi';
+
+export async function getStaticPaths() {
+  const projects = await getProjects();
+  return projects.map((project) => ({ params: { slug: project.slug } }));
+}
+
+// Looked up at render time (not passed through props) so edits in Strapi show up in dev without a restart.
+const project = ((await getProjects()) as Project[]).find((entry) => entry.slug === Astro.params.slug);
+if (!project) return Astro.redirect('/404');
+---
+
+<BaseLayout pageId="682806f1858ce75e72efa2bc" title={project.name} image={mediaUrl(project.image?.url)}>
+  <Nav variant="v2" />
+  <main class="main">
+    <section class="project-hero-section page-top-gap">
+      <div class="w-layout-blockcontainer main-container w-container">
+        <div class="project-hero-contents-wrapper">
+          <div class="project-hero-heading-block">
+            <div class="section-title-block max-width-540">
+              <div class="overflow-none">
+                <h1 class="section-title one">{project.name}</h1>
+              </div>
+            </div>
+            <div data-w-id="2cbfc1df-363f-b982-9cb6-e72bfcf187be" style="opacity:0" class="project-summary-block">
+              <p class="projects-summary">Powering a greener future with eco-friendly solar energy in Santa Fe.</p>
+            </div>
+            <div data-w-id="9cae82ee-85a8-7014-6787-85f14a3afb86" style="opacity:0" class="project-hero-button-block">
+              <a href="/contact" class="primary-button-v2 is-thinner w-inline-block">
+                <div class="button-bg-v2"></div>
+                <div class="button-arrow-block-v2 left small">
+                  <div class="button-arrow-icon w-embed"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M-5.94283e-06 9.00001L16 9.00001M16 9.00001L8 17M16 9.00001L8 1" stroke="currentColor" stroke-width="1.5"></path>
+                    </svg></div>
+                </div>
+                <div class="button-content-block">
+                  <p class="button-text is-white-mobile">Get Started</p>
+                </div>
+                <div class="button-arrow-block-v2 right small">
+                  <div class="button-arrow-icon icon-black w-embed"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M-5.94283e-06 9.00001L16 9.00001M16 9.00001L8 17M16 9.00001L8 1" stroke="currentColor" stroke-width="1.5"></path>
+                    </svg></div>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div data-w-id="7b833dc7-9a74-095b-f53b-f3f1705ee779" style="opacity:0" class="project-image-block"><img src={mediaUrl(project.image?.url)} loading="lazy" style="-webkit-transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" data-w-id="b513fdb3-e9fc-a940-5de1-6f67bcba88fb" alt={project.image?.alternativeText || ''} sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" srcset={imageSrcset(project.image)} class="project-heading-image"></div>
+        </div>
+      </div>
+    </section>
+    <div class="devider"></div>
+    <section class="project-details-section">
+      <div class="w-layout-blockcontainer main-container is-details w-container">
+        <div data-w-id="3aea4d2d-da9d-92b1-8530-91e0fa9aa238" style="opacity:0" class="project-details-contents-wrapper">
+          <RichText class="project-details" content={project.details} />
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

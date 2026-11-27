@@ -1,0 +1,114 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Nav from '@/components/global/Nav.astro';
+import Footer from '@/components/global/Footer.astro';
+import config from '@/config/config.json';
+
+// Set contact_form.action in src/config/config.json to any endpoint that accepts
+// form posts (Formspree, Basin, Getform, your own API...).
+const { action: formAction, method: formMethod } = config.contact_form;
+---
+
+<BaseLayout pageId="681cd42db17cbd80efbcc29e">
+  <Nav variant="v2" />
+  <div class="main">
+    <section class="contact-section page-top-gap">
+      <div class="w-layout-blockcontainer main-container w-container">
+        <div class="contact-contents-wrapper">
+          <div class="section-heading-block">
+            <div data-w-id="bad205e9-f108-0ef3-9526-57e5ab39bd31" style="opacity:0" class="section-badge">
+              <p class="tag">Contact us</p>
+            </div>
+            <div class="section-title-block max-width-540">
+              <div class="overflow-none">
+                <h1 class="section-title one">Let’s power a</h1>
+              </div>
+              <div class="overflow-none">
+                <h1 class="section-title two">greener future</h1>
+              </div>
+              <div class="overflow-none">
+                <h1 class="section-title three">together</h1>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form-wrapper">
+            <div data-w-id="1babecaa-b116-1a2e-b788-38a1d0c0e591" style="opacity:0" class="contact-form-block w-form">
+              <form id="email-form" name="email-form" data-name="Email Form" action={formAction || '#contact-form'} method={formMethod} data-contact-form data-configured={formAction ? 'true' : 'false'} class="contact-form" data-wf-page-id="681cd42db17cbd80efbcc29e" data-wf-element-id="1babecaa-b116-1a2e-b788-38a1d0c0e592">
+                <div class="form-single-input-block">
+                  <div class="form-input-label-block">
+                    <p class="form-input-label">Your name</p>
+                  </div>
+                  <div class="form-input-block"><input class="form-input-field w-input" maxlength="256" name="name" data-name="Name" aria-label="Your name" placeholder="Your full name" type="text" id="field" required=""></div>
+                </div>
+                <div class="form-single-input-block">
+                  <div class="form-input-label-block">
+                    <p class="form-input-label">Your email</p>
+                  </div>
+                  <div class="form-input-block"><input class="form-input-field w-input" maxlength="256" name="email" data-name="Email" aria-label="Your email" placeholder="Write your email" type="email" id="field-4" required=""></div>
+                </div>
+                <div class="form-single-input-block">
+                  <div class="form-input-label-block">
+                    <p class="form-input-label">Your phone</p>
+                  </div>
+                  <div class="form-input-block"><input class="form-input-field w-input" maxlength="256" name="phone" data-name="Phone" aria-label="Your phone" placeholder="Your phone number" type="tel" id="field-3" required=""></div>
+                </div>
+                <div class="form-single-input-block">
+                  <div class="form-input-label-block">
+                    <p class="form-input-label">Message</p>
+                  </div>
+                  <div class="form-input-block"><textarea required="" placeholder="White your message" maxlength="5000" id="field-5" name="message" data-name="Message" aria-label="Message" class="form-input-field is-message w-input"></textarea></div>
+                </div>
+                <div class="form-button-block"><input type="submit" data-wait="Please wait..." class="form-button w-button" value="Submit"></div>
+              </form>
+              <div class="success-message w-form-done">
+                <p class="success-message-text">Thank you! Your submission has been received!</p>
+              </div>
+              <div class="error-message w-form-fail">
+                <p class="error-text">Oops! Something went wrong while submitting the form.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <Footer />
+  <script>
+    // Submits the contact form with fetch and shows the template's success / error
+    // blocks, the same way the original form behaved.
+    const form = document.querySelector<HTMLFormElement>('form[data-contact-form]');
+    if (form) {
+      const wrapper = form.parentElement!;
+      const done = wrapper.querySelector<HTMLElement>('.w-form-done');
+      const fail = wrapper.querySelector<HTMLElement>('.w-form-fail');
+      const button = form.querySelector<HTMLInputElement>('input[type="submit"]');
+
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        if (fail) fail.style.display = 'none';
+        if (form.dataset.configured !== 'true') {
+          console.warn('Contact form: set contact_form.action in src/config/config.json to receive submissions.');
+          if (fail) fail.style.display = 'block';
+          return;
+        }
+        const label = button?.value;
+        if (button) button.value = button.dataset.wait || label || '';
+        try {
+          const response = await fetch(form.action, {
+            method: form.method.toUpperCase(),
+            body: new FormData(form),
+            headers: { Accept: 'application/json' },
+          });
+          if (!response.ok) throw new Error(String(response.status));
+          form.style.display = 'none';
+          if (done) done.style.display = 'block';
+          form.reset();
+        } catch {
+          if (fail) fail.style.display = 'block';
+        } finally {
+          if (button && label) button.value = label;
+        }
+      });
+    }
+  </script>
+</BaseLayout>

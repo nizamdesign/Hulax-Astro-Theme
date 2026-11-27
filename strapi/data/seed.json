@@ -1,0 +1,3443 @@
+{
+  "services": [
+    {
+      "name": "Residential solar systems",
+      "slug": "residential-solar-systems",
+      "serviceOrder": 1,
+      "summary": "High-efficiency panels and smart designs to power your home with clean energy, lowering bills and emissions.",
+      "image": "service_image_one.webp",
+      "details": [
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Hulax, we make it easy for homeowners to switch to solar. Our residential solar systems are designed to reduce your energy bills, increase your home’s value, and help you contribute to a greener planet — all while enjoying reliable, low-maintenance power."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why go solar at home?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Save Money : Cut down on your electricity bills by generating your own clean energy."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Boost Property Value : Homes with solar panels are more attractive to eco-conscious buyers."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Low Maintenance : Once installed, your system works silently and efficiently with minimal upkeep."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Sustainable Living : Reduce your carbon footprint and join the movement toward energy independence."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "What’s included"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Every Hulax system includes custom design, high-performance solar panels, optional battery storage, and a mobile-friendly monitoring app. We handle permits, paperwork, and installation from start to finish."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Easy monitoring & maintenance"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Track your energy usage and production in real time from your phone or tablet. Our systems are designed for long-term durability and low maintenance, giving you peace of mind for years."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Financing made simple"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We offer $0-down financing options, flexible payment plans, and guidance on claiming tax credits and solar incentives making solar affordable for every homeowner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Commercial solar solutions",
+      "slug": "commercial-solar-solutions",
+      "serviceOrder": 2,
+      "summary": "Scalable solar setups for businesses, enhancing sustainability and reducing operational costs.",
+      "image": "service_image_two.webp",
+      "details": [
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Hulax, we make it easy for homeowners to switch to solar. Our residential solar systems are designed to reduce your energy bills, increase your home’s value, and help you contribute to a greener planet — all while enjoying reliable, low-maintenance power."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why go solar at home?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Save Money : Cut down on your electricity bills by generating your own clean energy."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Boost Property Value : Homes with solar panels are more attractive to eco-conscious buyers."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Low Maintenance : Once installed, your system works silently and efficiently with minimal upkeep."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Sustainable Living : Reduce your carbon footprint and join the movement toward energy independence."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "What’s included"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Every Hulax system includes custom design, high-performance solar panels, optional battery storage, and a mobile-friendly monitoring app. We handle permits, paperwork, and installation from start to finish."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Easy monitoring & maintenance"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Track your energy usage and production in real time from your phone or tablet. Our systems are designed for long-term durability and low maintenance, giving you peace of mind for years."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Financing made simple"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We offer $0-down financing options, flexible payment plans, and guidance on claiming tax credits and solar incentives making solar affordable for every homeowner."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Solar energy consultation",
+      "slug": "solar-energy-consultation",
+      "serviceOrder": 3,
+      "summary": "Store solar energy for use anytime, ensuring uninterrupted power and maximum savings.",
+      "image": "service_image_three.webp",
+      "details": [
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Hulax, we make it easy for homeowners to switch to solar. Our residential solar systems are designed to reduce your energy bills, increase your home’s value, and help you contribute to a greener planet — all while enjoying reliable, low-maintenance power."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why go solar at home?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Save Money : Cut down on your electricity bills by generating your own clean energy."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Boost Property Value : Homes with solar panels are more attractive to eco-conscious buyers."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Low Maintenance : Once installed, your system works silently and efficiently with minimal upkeep."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Sustainable Living : Reduce your carbon footprint and join the movement toward energy independence."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "What’s included"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Every Hulax system includes custom design, high-performance solar panels, optional battery storage, and a mobile-friendly monitoring app. We handle permits, paperwork, and installation from start to finish."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Easy monitoring & maintenance"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Track your energy usage and production in real time from your phone or tablet. Our systems are designed for long-term durability and low maintenance, giving you peace of mind for years."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Financing made simple"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We offer $0-down financing options, flexible payment plans, and guidance on claiming tax credits and solar incentives making solar affordable for every homeowner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Off-grid & backup systems",
+      "slug": "off-grid-backup-systems",
+      "serviceOrder": 4,
+      "summary": "Expert care and eco-conscious upgrades to keep your system performing at its best for years.",
+      "image": "service_image_four.webp",
+      "details": [
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Hulax, we make it easy for homeowners to switch to solar. Our residential solar systems are designed to reduce your energy bills, increase your home’s value, and help you contribute to a greener planet — all while enjoying reliable, low-maintenance power."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why go solar at home?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Save Money : Cut down on your electricity bills by generating your own clean energy."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Boost Property Value : Homes with solar panels are more attractive to eco-conscious buyers."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Low Maintenance : Once installed, your system works silently and efficiently with minimal upkeep."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Sustainable Living : Reduce your carbon footprint and join the movement toward energy independence."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "What’s included"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Every Hulax system includes custom design, high-performance solar panels, optional battery storage, and a mobile-friendly monitoring app. We handle permits, paperwork, and installation from start to finish."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Easy monitoring & maintenance"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Track your energy usage and production in real time from your phone or tablet. Our systems are designed for long-term durability and low maintenance, giving you peace of mind for years."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Financing made simple"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We offer $0-down financing options, flexible payment plans, and guidance on claiming tax credits and solar incentives making solar affordable for every homeowner."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "The thompson family home",
+      "slug": "the-thompson-family-home",
+      "image": "projects_image_one.webp",
+      "details": [
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Project overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Located in sunny Santa Fe, New Mexico, the Thompson family’s home was the perfect candidate for solar energy. Their goal was to lower their environmental impact while saving on rising electricity costs. Hulax designed and installed a 6kW solar system tailored to their energy needs, complete with battery storage for round-the-clock clean power."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "The challenge"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The Thompsons faced high energy bills and wanted to align their lifestyle with their eco-conscious values. Their home, situated in a sunny but windy region, required a durable, efficient system that could withstand local conditions while maximizing energy output. They also needed a solution that allowed energy storage for evening use, as their peak consumption occurred after sunset."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "The hulax solution"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Hulax crafted a custom solution to meet the Thompsons’ goals, combining high-efficiency panels, a smart inverter, and eco-friendly battery storage. Our team used sustainable materials and low-impact installation techniques to minimize environmental disruption, delivering a system that’s as green as it is powerful."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greenwave tech office",
+      "slug": "greenwave-tech-office",
+      "image": "projects_image_two.webp",
+      "details": [
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Project overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Located in sunny Santa Fe, New Mexico, the Thompson family’s home was the perfect candidate for solar energy. Their goal was to lower their environmental impact while saving on rising electricity costs. Hulax designed and installed a 6kW solar system tailored to their energy needs, complete with battery storage for round-the-clock clean power."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "The challenge"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The Thompsons faced high energy bills and wanted to align their lifestyle with their eco-conscious values. Their home, situated in a sunny but windy region, required a durable, efficient system that could withstand local conditions while maximizing energy output. They also needed a solution that allowed energy storage for evening use, as their peak consumption occurred after sunset."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "The hulax solution"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Hulax crafted a custom solution to meet the Thompsons’ goals, combining high-efficiency panels, a smart inverter, and eco-friendly battery storage. Our team used sustainable materials and low-impact installation techniques to minimize environmental disruption, delivering a system that’s as green as it is powerful."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sunny hills community center",
+      "slug": "sunny-hills-community-center",
+      "image": "projects_image_three.webp",
+      "details": [
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Project overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Located in sunny Santa Fe, New Mexico, the Thompson family’s home was the perfect candidate for solar energy. Their goal was to lower their environmental impact while saving on rising electricity costs. Hulax designed and installed a 6kW solar system tailored to their energy needs, complete with battery storage for round-the-clock clean power."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "The challenge"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The Thompsons faced high energy bills and wanted to align their lifestyle with their eco-conscious values. Their home, situated in a sunny but windy region, required a durable, efficient system that could withstand local conditions while maximizing energy output. They also needed a solution that allowed energy storage for evening use, as their peak consumption occurred after sunset."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "The hulax solution"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Hulax crafted a custom solution to meet the Thompsons’ goals, combining high-efficiency panels, a smart inverter, and eco-friendly battery storage. Our team used sustainable materials and low-impact installation techniques to minimize environmental disruption, delivering a system that’s as green as it is powerful."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The rivera farmstead",
+      "slug": "the-rivera-farmstead",
+      "image": "projects_image_four.webp",
+      "details": [
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Project overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Located in sunny Santa Fe, New Mexico, the Thompson family’s home was the perfect candidate for solar energy. Their goal was to lower their environmental impact while saving on rising electricity costs. Hulax designed and installed a 6kW solar system tailored to their energy needs, complete with battery storage for round-the-clock clean power."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "The challenge"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The Thompsons faced high energy bills and wanted to align their lifestyle with their eco-conscious values. Their home, situated in a sunny but windy region, required a durable, efficient system that could withstand local conditions while maximizing energy output. They also needed a solution that allowed energy storage for evening use, as their peak consumption occurred after sunset."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "The hulax solution"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Hulax crafted a custom solution to meet the Thompsons’ goals, combining high-efficiency panels, a smart inverter, and eco-friendly battery storage. Our team used sustainable materials and low-impact installation techniques to minimize environmental disruption, delivering a system that’s as green as it is powerful."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "title": "5 ways to boost your home’s solar efficiency",
+      "slug": "5-ways-to-boost-your-homes-solar-efficiency",
+      "date": "2025-05-23",
+      "image": "blog_image_one.webp",
+      "details": [
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you invest in solar panels, you want them to perform at their best. Boosting your system’s efficiency means more energy savings, better ROI, and a reduced carbon footprint. Here are five practical ways to get the most out of your solar setup."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Optimize your panel placement"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your panels should face the direction that gets the most sun exposure (usually south in most regions). Even a slight angle adjustment can significantly impact performance. If trees or other structures are causing shade, trimming or repositioning might be worth the investment."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Install a solar monitoring system"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Monitoring tools give you real-time insights into your solar production, usage, and savings. If something’s off — like a sudden dip in performance — you’ll know immediately and can take action before it affects your bill."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Upgrade to a battery storage system"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Adding a battery lets you store extra solar energy for use at night or during outages. This not only increases your energy independence but also reduces your reliance on the grid, especially during peak hours when rates are highest."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Improve home energy efficiency"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your solar system performs better when your home uses energy smarter. Seal air leaks, upgrade to LED lighting, install energy-efficient appliances, and consider using smart thermostats. These small changes reduce energy demand, so your solar system covers more of your needs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The future of solar tech: Trends to watch in 2025 and beyond",
+      "slug": "the-future-of-solar-tech-trends-to-watch-in-2025-and-beyond",
+      "date": "2025-05-23",
+      "image": "blog_image_two.webp",
+      "details": [
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you invest in solar panels, you want them to perform at their best. Boosting your system’s efficiency means more energy savings, better ROI, and a reduced carbon footprint. Here are five practical ways to get the most out of your solar setup."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Optimize your panel placement"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your panels should face the direction that gets the most sun exposure (usually south in most regions). Even a slight angle adjustment can significantly impact performance. If trees or other structures are causing shade, trimming or repositioning might be worth the investment."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Install a solar monitoring system"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Monitoring tools give you real-time insights into your solar production, usage, and savings. If something’s off — like a sudden dip in performance — you’ll know immediately and can take action before it affects your bill."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Upgrade to a battery storage system"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Adding a battery lets you store extra solar energy for use at night or during outages. This not only increases your energy independence but also reduces your reliance on the grid, especially during peak hours when rates are highest."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Improve home energy efficiency"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your solar system performs better when your home uses energy smarter. Seal air leaks, upgrade to LED lighting, install energy-efficient appliances, and consider using smart thermostats. These small changes reduce energy demand, so your solar system covers more of your needs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The environmental impact of solar: by the numbers",
+      "slug": "the-environmental-impact-of-solar-by-the-numbers",
+      "date": "2025-05-23",
+      "image": "blog_image_three.webp",
+      "details": [
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you invest in solar panels, you want them to perform at their best. Boosting your system’s efficiency means more energy savings, better ROI, and a reduced carbon footprint. Here are five practical ways to get the most out of your solar setup."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Optimize your panel placement"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your panels should face the direction that gets the most sun exposure (usually south in most regions). Even a slight angle adjustment can significantly impact performance. If trees or other structures are causing shade, trimming or repositioning might be worth the investment."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Install a solar monitoring system"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Monitoring tools give you real-time insights into your solar production, usage, and savings. If something’s off — like a sudden dip in performance — you’ll know immediately and can take action before it affects your bill."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Upgrade to a battery storage system"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Adding a battery lets you store extra solar energy for use at night or during outages. This not only increases your energy independence but also reduces your reliance on the grid, especially during peak hours when rates are highest."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Improve home energy efficiency"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your solar system performs better when your home uses energy smarter. Seal air leaks, upgrade to LED lighting, install energy-efficient appliances, and consider using smart thermostats. These small changes reduce energy demand, so your solar system covers more of your needs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How solar batteries work (and why you might want one)",
+      "slug": "how-solar-batteries-work-and-why-you-might-want-one",
+      "date": "2025-05-23",
+      "image": "blog_image_four.webp",
+      "details": [
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you invest in solar panels, you want them to perform at their best. Boosting your system’s efficiency means more energy savings, better ROI, and a reduced carbon footprint. Here are five practical ways to get the most out of your solar setup."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Optimize your panel placement"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your panels should face the direction that gets the most sun exposure (usually south in most regions). Even a slight angle adjustment can significantly impact performance. If trees or other structures are causing shade, trimming or repositioning might be worth the investment."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Install a solar monitoring system"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Monitoring tools give you real-time insights into your solar production, usage, and savings. If something’s off — like a sudden dip in performance — you’ll know immediately and can take action before it affects your bill."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Upgrade to a battery storage system"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Adding a battery lets you store extra solar energy for use at night or during outages. This not only increases your energy independence but also reduces your reliance on the grid, especially during peak hours when rates are highest."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Improve home energy efficiency"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your solar system performs better when your home uses energy smarter. Seal air leaks, upgrade to LED lighting, install energy-efficient appliances, and consider using smart thermostats. These small changes reduce energy demand, so your solar system covers more of your needs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Top 5 myths about residential solar — Debunked",
+      "slug": "top-5-myths-about-residential-solar----debunked",
+      "date": "2025-05-23",
+      "image": "blog_image_five.webp",
+      "details": [
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you invest in solar panels, you want them to perform at their best. Boosting your system’s efficiency means more energy savings, better ROI, and a reduced carbon footprint. Here are five practical ways to get the most out of your solar setup."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Optimize your panel placement"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your panels should face the direction that gets the most sun exposure (usually south in most regions). Even a slight angle adjustment can significantly impact performance. If trees or other structures are causing shade, trimming or repositioning might be worth the investment."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Install a solar monitoring system"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Monitoring tools give you real-time insights into your solar production, usage, and savings. If something’s off — like a sudden dip in performance — you’ll know immediately and can take action before it affects your bill."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Upgrade to a battery storage system"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Adding a battery lets you store extra solar energy for use at night or during outages. This not only increases your energy independence but also reduces your reliance on the grid, especially during peak hours when rates are highest."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Improve home energy efficiency"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your solar system performs better when your home uses energy smarter. Seal air leaks, upgrade to LED lighting, install energy-efficient appliances, and consider using smart thermostats. These small changes reduce energy demand, so your solar system covers more of your needs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The environmental impact of solar energy",
+      "slug": "the-environmental-impact-of-solar-energy",
+      "date": "2025-05-23",
+      "image": "blog_image_six.webp",
+      "details": [
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you invest in solar panels, you want them to perform at their best. Boosting your system’s efficiency means more energy savings, better ROI, and a reduced carbon footprint. Here are five practical ways to get the most out of your solar setup."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Optimize your panel placement"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your panels should face the direction that gets the most sun exposure (usually south in most regions). Even a slight angle adjustment can significantly impact performance. If trees or other structures are causing shade, trimming or repositioning might be worth the investment."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Install a solar monitoring system"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Monitoring tools give you real-time insights into your solar production, usage, and savings. If something’s off — like a sudden dip in performance — you’ll know immediately and can take action before it affects your bill."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Upgrade to a battery storage system"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Adding a battery lets you store extra solar energy for use at night or during outages. This not only increases your energy independence but also reduces your reliance on the grid, especially during peak hours when rates are highest."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Improve home energy efficiency"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your solar system performs better when your home uses energy smarter. Seal air leaks, upgrade to LED lighting, install energy-efficient appliances, and consider using smart thermostats. These small changes reduce energy demand, so your solar system covers more of your needs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How to maintain your solar panels year-round",
+      "slug": "how-to-maintain-your-solar-panels-year-round",
+      "date": "2025-05-23",
+      "image": "blog_image_seven.webp",
+      "details": [
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you invest in solar panels, you want them to perform at their best. Boosting your system’s efficiency means more energy savings, better ROI, and a reduced carbon footprint. Here are five practical ways to get the most out of your solar setup."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Optimize your panel placement"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your panels should face the direction that gets the most sun exposure (usually south in most regions). Even a slight angle adjustment can significantly impact performance. If trees or other structures are causing shade, trimming or repositioning might be worth the investment."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Install a solar monitoring system"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Monitoring tools give you real-time insights into your solar production, usage, and savings. If something’s off — like a sudden dip in performance — you’ll know immediately and can take action before it affects your bill."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Upgrade to a battery storage system"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Adding a battery lets you store extra solar energy for use at night or during outages. This not only increases your energy independence but also reduces your reliance on the grid, especially during peak hours when rates are highest."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Improve home energy efficiency"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your solar system performs better when your home uses energy smarter. Seal air leaks, upgrade to LED lighting, install energy-efficient appliances, and consider using smart thermostats. These small changes reduce energy demand, so your solar system covers more of your needs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why solar is the future of business sustainability",
+      "slug": "why-solar-is-the-future-of-business-sustainability",
+      "date": "2025-05-23",
+      "image": "blog_image_eight.webp",
+      "details": [
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you invest in solar panels, you want them to perform at their best. Boosting your system’s efficiency means more energy savings, better ROI, and a reduced carbon footprint. Here are five practical ways to get the most out of your solar setup."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Optimize your panel placement"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your panels should face the direction that gets the most sun exposure (usually south in most regions). Even a slight angle adjustment can significantly impact performance. If trees or other structures are causing shade, trimming or repositioning might be worth the investment."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Install a solar monitoring system"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Monitoring tools give you real-time insights into your solar production, usage, and savings. If something’s off — like a sudden dip in performance — you’ll know immediately and can take action before it affects your bill."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Upgrade to a battery storage system"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Adding a battery lets you store extra solar energy for use at night or during outages. This not only increases your energy independence but also reduces your reliance on the grid, especially during peak hours when rates are highest."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Improve home energy efficiency"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your solar system performs better when your home uses energy smarter. Seal air leaks, upgrade to LED lighting, install energy-efficient appliances, and consider using smart thermostats. These small changes reduce energy demand, so your solar system covers more of your needs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Solar 101: What every homeowner should know",
+      "slug": "solar-101-what-every-homeowner-should-know",
+      "date": "2025-05-23",
+      "image": "blog_image_nine.webp",
+      "details": [
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you invest in solar panels, you want them to perform at their best. Boosting your system’s efficiency means more energy savings, better ROI, and a reduced carbon footprint. Here are five practical ways to get the most out of your solar setup."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Optimize your panel placement"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your panels should face the direction that gets the most sun exposure (usually south in most regions). Even a slight angle adjustment can significantly impact performance. If trees or other structures are causing shade, trimming or repositioning might be worth the investment."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Install a solar monitoring system"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Monitoring tools give you real-time insights into your solar production, usage, and savings. If something’s off — like a sudden dip in performance — you’ll know immediately and can take action before it affects your bill."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Upgrade to a battery storage system"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Adding a battery lets you store extra solar energy for use at night or during outages. This not only increases your energy independence but also reduces your reliance on the grid, especially during peak hours when rates are highest."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "children": [
+            {
+              "type": "text",
+              "text": "Improve home energy efficiency"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your solar system performs better when your home uses energy smarter. Seal air leaks, upgrade to LED lighting, install energy-efficient appliances, and consider using smart thermostats. These small changes reduce energy demand, so your solar system covers more of your needs."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "teamMembers": [
+    {
+      "name": "David Backham",
+      "slug": "david-backham",
+      "designation": "Solar Advocate",
+      "image": "team_member_image_one.webp",
+      "socialLinkOne": "https://twitter.com",
+      "socialLinkTwo": "https://linkedin.com/",
+      "bio": "David Backham is a solar project manager with 10+ years’ experience leading residential and commercial installations, delivering projects efficiently and with quality and client satisfaction.",
+      "email": "agent@gmail.com",
+      "phone": "0123456789"
+    },
+    {
+      "name": "Robert Garcia",
+      "slug": "robert-garcia-solar-educator",
+      "designation": "Solar Educator",
+      "image": "team_member_image_two.webp",
+      "socialLinkOne": "https://twitter.com/",
+      "socialLinkTwo": "https://linkedin.com/",
+      "bio": "Robert Garcia is a solar project manager with 10+ years’ experience leading residential and commercial installations, delivering projects efficiently and with quality and client satisfaction.",
+      "email": "agent@gmail.com",
+      "phone": "0123456789"
+    },
+    {
+      "name": "Laura Miller",
+      "slug": "laura-miller-solar-analyst",
+      "designation": "Solar Analyst",
+      "image": "team_member_image_three.webp",
+      "socialLinkOne": "https://twitter.com/",
+      "socialLinkTwo": "https://linkedin.com/",
+      "bio": "Laura Miller is a solar project manager with 10+ years’ experience leading residential and commercial installations, delivering projects efficiently and with quality and client satisfaction.",
+      "email": "agent@gmail.com",
+      "phone": "0123456789"
+    },
+    {
+      "name": "David Wilson",
+      "slug": "david-wilson-solar-researcher",
+      "designation": "Solar Researcher",
+      "image": "team_member_image_four.webp",
+      "socialLinkOne": "https://twitter.com/",
+      "socialLinkTwo": "https://linkedin.com/",
+      "bio": "David Wilson is a solar project manager with 10+ years’ experience leading residential and commercial installations, delivering projects efficiently and with quality and client satisfaction.",
+      "email": "agent@gmail.com",
+      "phone": "0123456789"
+    },
+    {
+      "name": "Chris Lee",
+      "slug": "chris-lee-solar-project-manager",
+      "designation": "Solar Project Manager",
+      "image": "team_member_image_five.webp",
+      "socialLinkOne": "https://twitter.com/",
+      "socialLinkTwo": "https://linkedin.com/",
+      "bio": "Chris Lee is a solar project manager with 10+ years’ experience leading residential and commercial installations, delivering projects efficiently and with quality and client satisfaction.",
+      "email": "agent@gmail.com",
+      "phone": "0123456789"
+    },
+    {
+      "name": "Emily Davis",
+      "slug": "emily-davis-solar-consultant",
+      "designation": "Solar Consultant",
+      "image": "team_member_image_six.webp",
+      "socialLinkOne": "https://twitter.com/",
+      "socialLinkTwo": "https://linkedin.com/",
+      "bio": "Emily Davis is a solar project manager with 10+ years’ experience leading residential and commercial installations, delivering projects efficiently and with quality and client satisfaction.",
+      "email": "agent@gmail.com",
+      "phone": "0123456789"
+    },
+    {
+      "name": "Mike Johnson",
+      "slug": "mike-johnson-solar-technician",
+      "designation": "Solar Technician",
+      "image": "team_member_image_seven.webp",
+      "socialLinkOne": "https://twitter.com/",
+      "socialLinkTwo": "https://linkedin.com/",
+      "bio": "Mike Johnson is a solar project manager with 10+ years’ experience leading residential and commercial installations, delivering projects efficiently and with quality and client satisfaction.",
+      "email": "agent@gmail.com",
+      "phone": "0123456789"
+    },
+    {
+      "name": "Jane Smith",
+      "slug": "jane-smith-solar-engineer",
+      "designation": "Solar Engineer",
+      "image": "team_member_image_eight.webp",
+      "socialLinkOne": "https://twitter.com/",
+      "socialLinkTwo": "https://linkedin.com/",
+      "bio": "Jane Smith is a solar project manager with 10+ years’ experience leading residential and commercial installations, delivering projects efficiently and with quality and client satisfaction.",
+      "email": "agent@gmail.com",
+      "phone": "0123456789"
+    },
+    {
+      "name": "John Doe",
+      "slug": "john-doe-solar-expert",
+      "designation": "Solar Expert",
+      "image": "team_member_image_nine.webp",
+      "socialLinkOne": "https://twitter.com/",
+      "socialLinkTwo": "https://linkedin.com/",
+      "bio": "John Doe is a solar project manager with 10+ years’ experience leading residential and commercial installations, delivering projects efficiently and with quality and client satisfaction.",
+      "email": "agent@gmail.com",
+      "phone": "0123456789"
+    }
+  ]
+}

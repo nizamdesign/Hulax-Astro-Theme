@@ -1,0 +1,76 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Nav from '@/components/global/Nav.astro';
+import Footer from '@/components/global/Footer.astro';
+import BlogCard from '@/components/cms/BlogCard.astro';
+import RichText from '@/components/cms/RichText.astro';
+import { getBlogs, imageSrcset, mediaUrl } from '@/lib/strapi';
+import type { Blog } from '@/types/strapi';
+
+export async function getStaticPaths() {
+  const blogs = await getBlogs();
+  return blogs.map((blog) => ({ params: { slug: blog.slug } }));
+}
+
+// Looked up at render time (not passed through props) so edits in Strapi show up in dev without a restart.
+const blogs: Blog[] = await getBlogs();
+const blog = blogs.find((entry) => entry.slug === Astro.params.slug);
+if (!blog) return Astro.redirect('/404');
+// "Discover our more articles": the next three posts in list order, excluding this one.
+const related = blogs.filter((other) => other.slug !== blog.slug).slice(0, 3);
+---
+
+<BaseLayout pageId="6827eeae57652c99ad3849b1" title={blog.title} image={mediaUrl(blog.image?.url)} type="article">
+  <Nav variant="v2" />
+  <main class="main">
+    <section class="blog-details-hero-section page-top-gap">
+      <div class="w-layout-blockcontainer main-container w-container">
+        <div class="blog-detials-hero-contents-wrapper">
+          <div class="section-title-block">
+            <div class="overflow-none">
+              <h1 class="section-title one">{blog.title}</h1>
+            </div>
+          </div>
+          <div data-w-id="0bbf16c8-2ff2-9a33-7a96-adc7e2c21b10" style="opacity:0" class="blog-details-image-block"><img src={mediaUrl(blog.image?.url)} loading="lazy" style="-webkit-transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" data-w-id="9da181c5-cd6a-346d-9e01-29535a34787a" alt={blog.image?.alternativeText || ''} sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" srcset={imageSrcset(blog.image)} class="blog-details-image"></div>
+        </div>
+      </div>
+    </section>
+    <section class="blog-details-section">
+      <div class="w-layout-blockcontainer main-container is-details w-container">
+        <div class="blog-details-contents-wraper">
+          <div data-w-id="33aaf9f5-0171-250d-1d7c-0579ca0fc4a3" style="opacity:0" class="blog-details-block">
+            <RichText class="blog-details" content={blog.details} />
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="other-blogs-section">
+      <div class="w-layout-blockcontainer main-container w-container">
+        <div class="section-heading-block flex-vertical-center">
+          <div data-w-id="4228075d-9167-7483-e1cf-ebfb6bfc9d11" style="opacity:0" class="section-badge">
+            <p class="tag">More blog</p>
+          </div>
+          <div class="section-title-block max-width-800">
+            <div class="section-title-block">
+              <div class="overflow-none">
+                <h2 class="section-title one">Discover our more articles</h2>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div data-w-id="9759a01a-4c36-4ef0-95f6-66e6019f1981" style="opacity:0" class="blog-cards-wrapper w-dyn-list">
+          <div role="list" class="blog-cards-block w-dyn-items">
+            {related.map((blog) => <BlogCard blog={blog} />)}
+          </div>
+          {related.length === 0 && (
+            <div class="w-dyn-empty">
+              <div>No items found.</div>
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+    <section></section>
+  </main>
+  <Footer />
+</BaseLayout>

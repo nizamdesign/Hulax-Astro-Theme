@@ -1,0 +1,31 @@
+{
+  "site": {
+    "title": "Hulax - Solar Energy Astro Theme",
+    "base_url": "https://hulax-astro-theme.vercel.app",
+    "lang": "en",
+    "logo": "/images/brand_logo.svg",
+    "logo_footer": "/images/footer_brand_logo.svg",
+    "favicon": "/images/favicon.svg",
+    "webclip": "/images/webclip.svg"
+  },
+  "metadata": {
+    "meta_author": "Glimix Studio",
+    "meta_description": "Hulax is a clean and modern Astro theme built for solar energy providers, green tech companies, and sustainable energy startups. It’s ideal for businesses looking to showcase their services, educate customers, and highlight eco-conscious values through a stylish and functional design.",
+    "meta_image": "/images/open_graph_image.webp"
+  },
+  "webflow": {
+    "site_id": "681cd214e834bb2df8b624cd"
+  },
+  "contact_form": {
+    "action": "",
+    "method": "POST"
+  },
+  "footer": {
+    "credit_text": "Design by",
+    "credit_name": "Glimix Studio",
+    "credit_url": "https://glimix.studio",
+    "powered_by_text": "Powered by",
+    "powered_by_name": "Astro",
+    "powered_by_url": "https://astro.build"
+  }
+}

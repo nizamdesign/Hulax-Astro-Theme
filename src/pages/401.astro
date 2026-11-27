@@ -1,0 +1,38 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import config from '@/config/config.json';
+
+// Password-protected page screen. A static site has no password protection of its own,
+// so this page is presentational: submitting shows the template's error state.
+---
+
+<BaseLayout pageId="682b2e0929866c8903c6ea94" title="Protected page" noindex>
+  <div class="utility-page-wrap">
+    <a href="/" class="protected-password-brand-block w-inline-block"><img src={config.site.logo} loading="lazy" alt="Brand Logo" class="utility-brand-image-block"></a>
+    <div class="utility-page-content w-password-page w-form">
+      <form action="/401" method="get" id="email-form" name="email-form" data-name="Email Form" class="utility-page-form w-password-page">
+        <div class="protected-page-header-content">
+          <h4 class="section-title">Forgot password</h4>
+        </div>
+        <div class="summery-block">
+          <p class="section-summary">Enter your registered email to reset your password</p>
+        </div>
+        <div class="protected-pass-text-field-block">
+          <label for="pass" class="protected-pass-text-field-label w-password-page">Password</label>
+          <input class="protected-pass-text-field w-password-page w-input" autofocus="true" maxlength="256" name="pass" data-name="field" placeholder="Enter your password" type="password" id="pass">
+        </div>
+        <input type="hidden" name="e" value="1">
+        <input type="submit" data-wait="Please wait..." class="protected-pass-submit-button w-password-page w-button" value="Submit">
+        <div class="error-message w-password-page w-form-fail">
+          <p class="error-text">Incorrect password. Please try again.</p>
+        </div>
+      </form>
+      <div class="protected-pass-image-block"><img sizes="(max-width: 1136px) 100vw, 1136px" srcset="/images/protected_password_image-p-500.webp 500w, /images/protected_password_image-p-800.webp 800w, /images/protected_password_image-p-1080.webp 1080w, /images/protected_password_image.webp 1136w" alt="401 Image" src="/images/protected_password_image.webp" loading="lazy" class="protected-pass-image"></div>
+    </div>
+  </div>
+  <script is:inline>
+    if (/[?&]e=1(&|$)/.test(document.location.search)) {
+      document.querySelector('.w-password-page.w-form-fail').style.display = 'block';
+    }
+  </script>
+</BaseLayout>

@@ -1,0 +1,24 @@
+---
+import type { Project } from '@/types/strapi';
+import { entryUrl, mediaUrl } from '@/lib/strapi';
+
+export interface Props {
+  project: Project;
+}
+const { project } = Astro.props;
+---
+
+<div role="listitem" class="project-card-block w-dyn-item">
+  <a data-w-id="e4e2697a-3926-8f7b-71c6-3c313583cf11" style={`background-image:url("${mediaUrl(project.image?.url)}");opacity:0`} href={entryUrl('projects', project.slug)} class="project-card w-inline-block">
+    <div class="project-title-block">
+      <div class="project-title">{project.name}</div>
+    </div>
+    <div class="project-arrow-block">
+      <div style="-webkit-transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="project-arrow">
+        <div aria-label="project-arrow-icon" class="project-arrow-icon w-embed"><svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0.685541 21.6856L41.3145 21.6856M41.3145 21.6856L21 42M41.3145 21.6856L21 1.37109" stroke="currentColor" stroke-width="3.5"></path>
+          </svg></div>
+      </div>
+    </div>
+  </a>
+</div>

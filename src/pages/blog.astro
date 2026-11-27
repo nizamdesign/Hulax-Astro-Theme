@@ -1,0 +1,45 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Nav from '@/components/global/Nav.astro';
+import Footer from '@/components/global/Footer.astro';
+import BlogCard from '@/components/cms/BlogCard.astro';
+import { getBlogs } from '@/lib/strapi';
+
+const blogs = await getBlogs();
+---
+
+<BaseLayout pageId="681cd4074a48ec7954738616">
+  <Nav variant="v2" />
+  <main class="main">
+    <section class="blog-section page-top-gap">
+      <div class="w-layout-blockcontainer main-container w-container">
+        <div class="blog-contents-wrapper">
+          <div class="section-heading-block flex-vertical-center">
+            <div data-w-id="b4f737c1-e4c4-bbd2-544e-a69dc677ca0c" style="opacity:0" class="section-badge">
+              <p class="tag">Blog</p>
+            </div>
+            <div class="section-title-block max-width-700">
+              <div class="overflow-none">
+                <h1 class="section-title one">Bright Ideas for a</h1>
+              </div>
+              <div class="overflow-none">
+                <h1 class="section-title two">Greener Future</h1>
+              </div>
+            </div>
+          </div>
+          <div class="blog-cards-wrapper w-dyn-list">
+            <div data-w-id="fa752a2d-35ba-e8ba-05e9-12887852e681" style="opacity:0" role="list" class="blog-cards-block w-dyn-items">
+              {blogs.map((blog) => <BlogCard blog={blog} wId="fa752a2d-35ba-e8ba-05e9-12887852e682" />)}
+            </div>
+            {blogs.length === 0 && (
+              <div class="w-dyn-empty">
+                <div>No items found.</div>
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

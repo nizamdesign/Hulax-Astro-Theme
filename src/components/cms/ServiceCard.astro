@@ -1,0 +1,42 @@
+---
+import ArrowIcon from '@/components/ui/ArrowIcon.astro';
+import type { Service } from '@/types/strapi';
+import { entryUrl, imageSrcset, mediaUrl } from '@/lib/strapi';
+
+export interface Props {
+  service: Service;
+}
+const { service } = Astro.props;
+const url = entryUrl('services', service.slug);
+---
+
+<div role="listitem" class="service-card w-dyn-item">
+  <a data-w-id="152ed4bd-fa39-7112-f967-5fd295621250" style="opacity:0" href={url} class="service-image-block w-inline-block"><img src={mediaUrl(service.image?.url)} loading="lazy" style="-webkit-transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1.4, 1.4, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" data-w-id="67ca2221-6aed-9cd4-f8fd-334c8230934d" alt={service.image?.alternativeText || 'Service Image'} sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" srcset={imageSrcset(service.image)} class="service-image"></a>
+  <div class="service-info-block">
+    <div class="service-info-heading-block">
+      <div data-w-id="518786b9-8d72-58e5-4ed4-bea03a90a19f" style="opacity:0" class="section-badge">
+        <p class="tag">{String(service.serviceOrder).padStart(2, '0')}</p>
+      </div>
+      <a data-w-id="3afc4938-893c-b6e9-03ff-f9ffe574e2ec" style="opacity:0" href={url} class="service-title-block w-inline-block">
+        <h3 class="service-title">{service.name}</h3>
+      </a>
+      <div data-w-id="76cd27f6-cd69-7c43-9296-89935fef5d83" style="opacity:0" class="service-summary-block">
+        <p class="service-summary">{service.summary}</p>
+      </div>
+    </div>
+    <div class="service-button-block">
+      <a data-w-id="2b390909-f2fa-4a2d-9565-baf5d8bcf149" style="opacity:0" href={url} class="primary-button-v2 w-inline-block">
+        <div class="button-bg-v2"></div>
+        <div class="button-arrow-block-v2 left">
+          <div aria-label="button-arrow-icon" class="button-arrow-icon w-embed"><ArrowIcon /></div>
+        </div>
+        <div class="button-content-block">
+          <p class="button-text is-white-mobile">Learn More</p>
+        </div>
+        <div class="button-arrow-block-v2 right">
+          <div aria-label="button-arrow-icon" class="button-arrow-icon icon-black w-embed"><ArrowIcon /></div>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>

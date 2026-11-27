@@ -1,0 +1,45 @@
+---
+// Renders Strapi "Blocks" rich text with the markup Webflow's rich-text element produces,
+// so the theme's `.w-richtext` styles apply unchanged.
+import InlineNodes from '@/components/cms/InlineNodes.astro';
+import { imageSrcset, mediaUrl } from '@/lib/strapi';
+import type { BlocksContent } from '@/types/strapi';
+
+export interface Props {
+  content: BlocksContent | null | undefined;
+  class: string;
+}
+const { content, class: className } = Astro.props;
+const blocks = content ?? [];
+---
+
+<div class={`${className} w-richtext`}>
+  {blocks.map((block) => {
+    switch (block.type) {
+      case 'heading': {
+        const Tag = `h${block.level}` as const;
+        return <Tag><InlineNodes nodes={block.children} /></Tag>;
+      }
+      case 'list': {
+        const Tag = block.format === 'ordered' ? 'ol' : 'ul';
+        return (
+          <Tag role="list">
+            {block.children.map((item) => <li><InlineNodes nodes={item.children} /></li>)}
+          </Tag>
+        );
+      }
+      case 'quote':
+        return <blockquote><InlineNodes nodes={block.children} /></blockquote>;
+      case 'code':
+        return <pre><code><InlineNodes nodes={block.children} /></code></pre>;
+      case 'image':
+        return (
+          <figure class="w-richtext-figure-type-image w-richtext-align-fullwidth">
+            <div><img src={mediaUrl(block.image.url)} srcset={imageSrcset(block.image)} alt={block.image.alternativeText ?? ''} loading="lazy" /></div>
+          </figure>
+        );
+      default:
+        return <p><InlineNodes nodes={block.children} /></p>;
+    }
+  })}
+</div>

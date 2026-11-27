@@ -1,0 +1,8 @@
+{
+  "main": [
+    { "name": "x", "label": "X", "url": "https://x.com" },
+    { "name": "facebook", "label": "Facebook", "url": "https://facebook.com" },
+    { "name": "instagram", "label": "Instagram", "url": "https://instagram.com" },
+    { "name": "linkedin", "label": "LinkedIn", "url": "https://linkedin.com" }
+  ]
+}

@@ -1,0 +1,31 @@
+---
+import TeamSocialIcon from '@/components/ui/TeamSocialIcon.astro';
+import type { TeamMember } from '@/types/strapi';
+import { imageSrcset, mediaUrl } from '@/lib/strapi';
+
+export interface Props {
+  member: TeamMember;
+  iconLabel?: string;
+}
+const { member, iconLabel = 'button-arrow-icon' } = Astro.props;
+---
+
+<div role="listitem" class="team-cards-item w-dyn-item">
+  <div class="team-card">
+    <div class="team-card-image-block"><img src={mediaUrl(member.image?.url)} loading="lazy" alt={member.image?.alternativeText || 'Team Member Image'} sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" srcset={imageSrcset(member.image)} class="team-card-image"></div>
+    <div class="agent-info-wrapper">
+      <div class="team-member-info-block">
+        <div class="team-member-name">{member.name}</div>
+        <p class="team-member-designation">{member.designation}</p>
+      </div>
+      <div class="team-member-social-meadia-wrapper">
+        <a href={member.socialLinkOne || '#'} target="_blank" rel="noopener" aria-label={`${member.name} on LinkedIn`} class="team-member-social-meadia-block w-inline-block">
+          <div aria-label={iconLabel} class="social-media-icon w-embed"><TeamSocialIcon name="linkedin" /></div>
+        </a>
+        <a href={member.socialLinkTwo || '#'} target="_blank" rel="noopener" aria-label={`${member.name} on Instagram`} class="team-member-social-meadia-block w-inline-block">
+          <div aria-label={iconLabel} class="social-media-icon w-embed"><TeamSocialIcon name="instagram" /></div>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
